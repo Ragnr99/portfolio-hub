@@ -13,7 +13,7 @@
 
 import {
   Newspaper, Gamepad2, Swords, BookOpen, Map, Code, Egg, Network, Sparkles, Package,
-  ScrollText,
+  ScrollText, Layers,
   type LucideIcon,
 } from 'lucide-react'
 
@@ -153,6 +153,21 @@ export const PROJECTS: Project[] = [
     demoUrl: '/palworld',
     demoLabel: 'Open the tools',
     githubUrl: 'https://github.com/Ragnr99/palworld-map',
+    status: 'Beta',
+  },
+  {
+    id: 'deckbook',
+    keywords: ['mtg','magic','commander','edh','deck','cards','yshtola','ghalta','giada'],
+    title: 'Commander Deckbook',
+    description: 'My Magic: The Gathering Commander decks, at every budget',
+    longDescription:
+      'A one-file deck site for my Commander decks (Y\'shtola, Giada and Ghalta): builds from the precon up to cEDH, side-by-side compares, a three-pane deck builder, convert lists that turn any build into any other with the cost of the new cards, and a searchable collection of every card I own, logged from binder photos. A Python pipeline pulls card data and live prices from Scryfall, tags every card by the job it does, and inlines it all into a single page.',
+    tags: ['Python', 'JavaScript', 'Scryfall API', 'Data Pipeline'],
+    icon: Layers,
+    accent: 'from-violet-500 via-purple-400 to-amber-400',
+    iconTint: 'bg-violet-100 dark:bg-violet-900/40 text-violet-600 dark:text-violet-300',
+    demoUrl: '/deckbook',
+    demoLabel: 'Open the Deckbook',
     status: 'Beta',
   },
   {

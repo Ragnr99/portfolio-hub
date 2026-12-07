@@ -7,4 +7,6 @@ export default defineConfig({
   // (custom domain; GitHub redirects the old ragnr99.github.io/portfolio-hub path here)
   base: '/',
   plugins: [react()],
+  // Changes every build, so embedded apps (Mana Vault) are re-fetched after each deploy instead of served from cache.
+  define: { __BUILD_ID__: JSON.stringify(Date.now().toString(36)) },
 })

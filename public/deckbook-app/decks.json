@@ -1,0 +1,3493 @@
+{
+ "version": 1,
+ "updated": "2026-12-06T19:51:55",
+ "commander": [
+  {
+   "id": "yshtola",
+   "commander": "Y'shtola, Night's Blessed",
+   "name": "My Deck",
+   "colors": "WUB",
+   "updated": "2026-11-30",
+   "cards": [
+    {
+     "name": "Alisaie Leveilleur",
+     "qty": 1,
+     "scryfallId": "ba96f831-02cb-4a74-a2e4-7f76444e3cd7"
+    },
+    {
+     "name": "Alphinaud Leveilleur",
+     "qty": 1,
+     "scryfallId": "65331e86-1ff3-45e4-b789-7afec4ca9bd5"
+    },
+    {
+     "name": "Arcane Sanctum",
+     "qty": 1,
+     "scryfallId": "82ce1102-a88c-46ff-9fc1-7153beb50b6a"
+    },
+    {
+     "name": "Arcane Signet",
+     "qty": 1,
+     "scryfallId": "4c861c4c-0520-46d9-b281-63a1188417dc"
+    },
+    {
+     "name": "Archaeomancer's Map",
+     "qty": 1,
+     "scryfallId": "c6ff5063-c93f-4b21-8d08-ab0e8e046d39"
+    },
+    {
+     "name": "Archmage Emeritus",
+     "qty": 1,
+     "scryfallId": "e85c555a-f034-4c79-92d8-610527d16529"
+    },
+    {
+     "name": "Ardbert, Warrior of Darkness",
+     "qty": 1,
+     "scryfallId": "9fc1ac8a-bbd4-4d17-81d9-fd04876084b1"
+    },
+    {
+     "name": "Ash Barrens",
+     "qty": 1,
+     "scryfallId": "77df073b-49dc-4743-82a3-d595bc938761"
+    },
+    {
+     "name": "Authority of the Consuls",
+     "qty": 1,
+     "scryfallId": "53e3fa87-8de0-4e3a-90bf-780dd0a9fb48"
+    },
+    {
+     "name": "Baleful Strix",
+     "qty": 1,
+     "scryfallId": "4ae1ec4a-5367-4663-841b-4038ae30a690"
+    },
+    {
+     "name": "Bastion of Remembrance",
+     "qty": 1,
+     "scryfallId": "68846892-3cdb-4a17-aef7-dd7a3aed22ff"
+    },
+    {
+     "name": "Bone to Ash",
+     "qty": 1,
+     "scryfallId": "db7a29e0-02a8-4d04-8b80-831a7bed58f7"
+    },
+    {
+     "name": "Cancel",
+     "qty": 1,
+     "scryfallId": "2667f1d1-18d3-4bb4-a071-dd65b237d733"
+    },
+    {
+     "name": "Choked Estuary",
+     "qty": 1,
+     "scryfallId": "d9cf2b77-afb0-4c21-bc23-6942ec292035"
+    },
+    {
+     "name": "Circle of Power",
+     "qty": 1,
+     "scryfallId": "c969bd0f-f174-4e2f-b95c-c9ccd5d0b8ba"
+    },
+    {
+     "name": "Cleansing Nova",
+     "qty": 1,
+     "scryfallId": "81096eba-ad0a-4fa8-8d56-5a1ea9a9155b"
+    },
+    {
+     "name": "Command Tower",
+     "qty": 1,
+     "scryfallId": "9ac9c12b-5135-4124-b01b-336560907940"
+    },
+    {
+     "name": "Contaminated Aquifer",
+     "qty": 1,
+     "scryfallId": "bf544abb-c338-4da4-bb77-eddd3aaacc9a"
+    },
+    {
+     "name": "Coveted Jewel",
+     "qty": 1,
+     "scryfallId": "5b4ce244-d34f-4e96-9fe5-a0a8cefb92c7"
+    },
+    {
+     "name": "Crux of Fate",
+     "qty": 1,
+     "scryfallId": "4d507db6-29a6-4816-8e37-5b6e318d740f"
+    },
+    {
+     "name": "Cut a Deal",
+     "qty": 1,
+     "scryfallId": "b42f5488-949f-434a-a9cf-c98e070d6a7f"
+    },
+    {
+     "name": "Dark Ritual",
+     "qty": 1,
+     "scryfallId": "48cb9467-657e-453f-afc8-1bf7121570ad"
+    },
+    {
+     "name": "Darkwater Catacombs",
+     "qty": 1,
+     "scryfallId": "bcb5a670-7c8f-4b76-82c6-c89abffbb4bd"
+    },
+    {
+     "name": "Demolition Field",
+     "qty": 1,
+     "scryfallId": "7f6d8cae-face-4bff-8c0a-348cefe1e9dd"
+    },
+    {
+     "name": "Demonic Tutor",
+     "qty": 1,
+     "scryfallId": "881e5922-b464-4a1a-b074-664bd6c0a7f6"
+    },
+    {
+     "name": "Desolate Mire",
+     "qty": 1,
+     "scryfallId": "a0ecbdad-aebf-421d-a71e-e112f8c0e4bb"
+    },
+    {
+     "name": "Dig Through Time",
+     "qty": 1,
+     "scryfallId": "766b2e52-6ba1-4222-a9f4-01a2bf3e9443"
+    },
+    {
+     "name": "Drowned Catacomb",
+     "qty": 1,
+     "scryfallId": "8a47d5f6-e08d-4311-97d0-16f7737b83a0"
+    },
+    {
+     "name": "Emet-Selch of the Third Seat",
+     "qty": 1,
+     "scryfallId": "dd3141de-633e-48e3-a89f-a91339f5e882"
+    },
+    {
+     "name": "Estinien Varlineau",
+     "qty": 1,
+     "scryfallId": "7812c768-8417-4689-9a51-f577c1cf5dc0"
+    },
+    {
+     "name": "Evolving Wilds",
+     "qty": 1,
+     "scryfallId": "351f791c-4bee-4fce-aee4-d0214ca0c945"
+    },
+    {
+     "name": "Exotic Orchard",
+     "qty": 1,
+     "scryfallId": "47c2b572-b54a-444c-8d74-b005e94d751f"
+    },
+    {
+     "name": "Exsanguinate",
+     "qty": 1,
+     "scryfallId": "333c8e71-fe90-408c-aabd-c5b7d83d0f03"
+    },
+    {
+     "name": "Fandaniel, Telophoroi Ascian",
+     "qty": 1,
+     "scryfallId": "08c9bf6c-fc52-4565-96d1-951a314e59e5"
+    },
+    {
+     "name": "Fetid Heath",
+     "qty": 1,
+     "scryfallId": "5277f73d-b964-4ce6-823d-ce0fbf0a2d28"
+    },
+    {
+     "name": "Final Judgment",
+     "qty": 1,
+     "scryfallId": "438a7db0-8005-46ac-8dd1-e7e364fd2ba7"
+    },
+    {
+     "name": "Glacial Fortress",
+     "qty": 1,
+     "scryfallId": "d75d748f-38c3-4a7f-8211-db62d5314180"
+    },
+    {
+     "name": "Grand Abolisher",
+     "qty": 1,
+     "scryfallId": "67e35a40-37dd-436c-b4ac-b17b04508c1f"
+    },
+    {
+     "name": "Hermes, Overseer of Elpis",
+     "qty": 1,
+     "scryfallId": "e04a05e5-7bff-46a4-aae1-6713977e6e30"
+    },
+    {
+     "name": "Idyllic Beachfront",
+     "qty": 1,
+     "scryfallId": "afe2ebec-0310-4b2f-ace4-fb293a1e4837"
+    },
+    {
+     "name": "Into the Story",
+     "qty": 1,
+     "scryfallId": "24c55c03-2c7a-416d-81d6-74a77a103704"
+    },
+    {
+     "name": "Island",
+     "qty": 3,
+     "scryfallId": "b92ec9f6-a56d-40c6-aee2-7d5e1524c985"
+    },
+    {
+     "name": "Isolated Chapel",
+     "qty": 1,
+     "scryfallId": "8ca61142-d0ed-42cb-9a51-0e44151f2b44"
+    },
+    {
+     "name": "Lethal Scheme",
+     "qty": 1,
+     "scryfallId": "0802be9f-686f-4321-afa4-d472241de653"
+    },
+    {
+     "name": "Liliana Vess",
+     "qty": 1,
+     "scryfallId": "8a15e31c-b208-4a52-b450-c058a75da9f7"
+    },
+    {
+     "name": "Lyse Hext",
+     "qty": 1,
+     "scryfallId": "97845ece-ceef-468c-a4e3-6fde1413c9f0"
+    },
+    {
+     "name": "Murder",
+     "qty": 1,
+     "scryfallId": "c8676f02-cf1e-4d40-a0c5-6e5a97417898"
+    },
+    {
+     "name": "Murderous Rider",
+     "qty": 1,
+     "scryfallId": "dd239710-62ef-43b5-aea2-e82bb385744d"
+    },
+    {
+     "name": "Nanogene Conversion",
+     "qty": 1,
+     "scryfallId": "81aa8dbd-ae18-4d62-a721-94afcb12bf27"
+    },
+    {
+     "name": "Observed Stasis",
+     "qty": 1,
+     "scryfallId": "6301c10c-8c27-4595-a0a7-30c621332b2c"
+    },
+    {
+     "name": "Papalymo Totolymo",
+     "qty": 1,
+     "scryfallId": "0b876b1e-fcf4-4e5c-81b0-1080ac8099ed"
+    },
+    {
+     "name": "Part the Waterveil",
+     "qty": 1,
+     "scryfallId": "83fe992f-0441-42be-89f9-2387b4bc24ce"
+    },
+    {
+     "name": "Path of Ancestry",
+     "qty": 1,
+     "scryfallId": "4dd83a5d-1908-4141-8449-fac5e77cd6c0"
+    },
+    {
+     "name": "Plains",
+     "qty": 4,
+     "scryfallId": "ee86ac2f-f398-4422-8721-8ac859fbf5bc"
+    },
+    {
+     "name": "Port Town",
+     "qty": 1,
+     "scryfallId": "f1ac3b7f-a1db-49df-ba02-fc80cb2f70af"
+    },
+    {
+     "name": "Prairie Stream",
+     "qty": 1,
+     "scryfallId": "ce3a0ad9-6b7a-470c-8e49-4121fea72c89"
+    },
+    {
+     "name": "Propaganda",
+     "qty": 1,
+     "scryfallId": "8fdbe10e-4a5c-43ee-abb5-20a8d5be9727"
+    },
+    {
+     "name": "Psychosis Crawler",
+     "qty": 1,
+     "scryfallId": "4dd84701-857e-4948-8cb8-39b8a321a177"
+    },
+    {
+     "name": "Reaper's Scythe",
+     "qty": 1,
+     "scryfallId": "e1e53ff2-c321-4fc8-b4d7-eb253d670c5b"
+    },
+    {
+     "name": "Relic of Legends",
+     "qty": 1,
+     "scryfallId": "ed235727-7e60-4b37-8947-4b3613711c4d"
+    },
+    {
+     "name": "Rhystic Study",
+     "qty": 1,
+     "scryfallId": "9f37c5b6-a59c-45cd-9a99-e9357fe9ea1b"
+    },
+    {
+     "name": "Scavenger Grounds",
+     "qty": 1,
+     "scryfallId": "a4e3f65d-8d73-4fd1-9de4-813ba6e40940"
+    },
+    {
+     "name": "Scrawling Crawler",
+     "qty": 1,
+     "scryfallId": "a1176dcf-40ee-4342-aa74-791b8352e99a"
+    },
+    {
+     "name": "Shineshadow Snarl",
+     "qty": 1,
+     "scryfallId": "e45eff2e-c624-4c59-b192-a9d7dc2eeeba"
+    },
+    {
+     "name": "Skycloud Expanse",
+     "qty": 1,
+     "scryfallId": "0972c465-0369-4ac2-9912-2898fad1bdba"
+    },
+    {
+     "name": "Snuff Out",
+     "qty": 1,
+     "scryfallId": "a3b1fc65-3620-4052-a1f8-1779d95029c7"
+    },
+    {
+     "name": "Sol Ring",
+     "qty": 1,
+     "scryfallId": "1abcafa9-0f27-482f-95a9-24520f0106b8"
+    },
+    {
+     "name": "Sublime Epiphany",
+     "qty": 1,
+     "scryfallId": "a71d0330-ae9b-48c4-802b-b2383958e0d4"
+    },
+    {
+     "name": "Sunken Hollow",
+     "qty": 1,
+     "scryfallId": "3eb96a33-46db-4d84-9a7f-9bb6a19a1a93"
+    },
+    {
+     "name": "Sunken Ruins",
+     "qty": 1,
+     "scryfallId": "2dbd21b1-d6cf-4d10-8a31-aa52208c95d7"
+    },
+    {
+     "name": "Sunlit Marsh",
+     "qty": 1,
+     "scryfallId": "4b163c67-2e88-4181-90c9-3f15eba59d03"
+    },
+    {
+     "name": "Swamp",
+     "qty": 4,
+     "scryfallId": "f66094ef-059b-4511-aa6e-835906736de4"
+    },
+    {
+     "name": "Swiftfoot Boots",
+     "qty": 1,
+     "scryfallId": "c193aab3-e53a-40ff-bd30-892170a88ff9"
+    },
+    {
+     "name": "Swords to Plowshares",
+     "qty": 1,
+     "scryfallId": "06554274-78ee-4bfc-b203-b81cb4639427"
+    },
+    {
+     "name": "Syphon Mind",
+     "qty": 1,
+     "scryfallId": "601be092-2353-4b86-ac01-e8fbdbed29b7"
+    },
+    {
+     "name": "Talisman of Dominance",
+     "qty": 1,
+     "scryfallId": "c7fb7ff7-aef0-4893-a120-e17a082cd07f"
+    },
+    {
+     "name": "Talisman of Hierarchy",
+     "qty": 1,
+     "scryfallId": "79696e14-837f-431a-b5fb-fe3620bb8262"
+    },
+    {
+     "name": "Talisman of Progress",
+     "qty": 1,
+     "scryfallId": "2dc4dfe7-ae80-4a6e-b588-fd497c35fe37"
+    },
+    {
+     "name": "Tataru Taru",
+     "qty": 1,
+     "scryfallId": "93176e85-2343-43a8-8578-69699b464b86"
+    },
+    {
+     "name": "Temple of the False God",
+     "qty": 1,
+     "scryfallId": "f1cb4775-8e14-4c83-a417-40d1432ac90a"
+    },
+    {
+     "name": "Thancred Waters",
+     "qty": 1,
+     "scryfallId": "cc74ea74-05cf-4a33-84df-94ec34e816fe"
+    },
+    {
+     "name": "Thought Vessel",
+     "qty": 1,
+     "scryfallId": "5c617d99-354a-4586-9a09-1671c0e88754"
+    },
+    {
+     "name": "Torrential Gearhulk",
+     "qty": 1,
+     "scryfallId": "a6a0afd5-f3f9-459e-bd03-1a7a3521b570"
+    },
+    {
+     "name": "Transpose",
+     "qty": 1,
+     "scryfallId": "66392b0e-8691-42a4-bc84-03b017174a73"
+    },
+    {
+     "name": "Underground River",
+     "qty": 1,
+     "scryfallId": "c219a41a-d5f4-42f3-841c-2518be583198"
+    },
+    {
+     "name": "Urianger Augurelt",
+     "qty": 1,
+     "scryfallId": "44d44107-da15-41b9-8dfb-6335c1cbd83a"
+    },
+    {
+     "name": "Vault of the Archangel",
+     "qty": 1,
+     "scryfallId": "35a65437-430a-42ef-854f-6e66f8e1a04a"
+    },
+    {
+     "name": "Vindicate",
+     "qty": 1,
+     "scryfallId": "1b2c1bf2-d03a-4cd5-ab51-26c928949497"
+    },
+    {
+     "name": "Void Rend",
+     "qty": 1,
+     "scryfallId": "b1fe4252-f5f8-405a-82c4-2c7b35e7e7fb"
+    },
+    {
+     "name": "White Auracite",
+     "qty": 1,
+     "scryfallId": "2df6f515-9d21-4769-b1c4-c219611bccbb"
+    },
+    {
+     "name": "Wizard's Staff",
+     "qty": 1,
+     "scryfallId": "0de529a7-bdc5-4581-a169-1ad123bc099a"
+    },
+    {
+     "name": "Y'shtola, Night's Blessed",
+     "qty": 1,
+     "scryfallId": "c7f2c2d5-e052-49e8-b5de-712858c2ea78"
+    }
+   ]
+  },
+  {
+   "id": "aesi",
+   "commander": "Aesi, Tyrant of Gyre Strait",
+   "name": "My Deck",
+   "colors": "GU",
+   "updated": "",
+   "cards": [
+    {
+     "name": "Aesi, Tyrant of Gyre Strait",
+     "qty": 1
+    },
+    {
+     "name": "Command Tower",
+     "qty": 1,
+     "scryfallId": "9ac9c12b-5135-4124-b01b-336560907940"
+    },
+    {
+     "name": "Evolving Wilds",
+     "qty": 1,
+     "scryfallId": "351f791c-4bee-4fce-aee4-d0214ca0c945"
+    },
+    {
+     "name": "Terramorphic Expanse",
+     "qty": 1,
+     "scryfallId": "80e9c309-5903-49ac-869f-9f3c7aa827fd"
+    },
+    {
+     "name": "Fabled Passage",
+     "qty": 1
+    },
+    {
+     "name": "Myriad Landscape",
+     "qty": 1
+    },
+    {
+     "name": "Blighted Woodland",
+     "qty": 1
+    },
+    {
+     "name": "Simic Growth Chamber",
+     "qty": 1
+    },
+    {
+     "name": "Lumbering Falls",
+     "qty": 1,
+     "scryfallId": "f0d8d2e4-3ebe-4311-b99e-dea9fb0b20ac"
+    },
+    {
+     "name": "Hinterland Harbor",
+     "qty": 1
+    },
+    {
+     "name": "Yavimaya Coast",
+     "qty": 1
+    },
+    {
+     "name": "Flooded Grove",
+     "qty": 1
+    },
+    {
+     "name": "Reliquary Tower",
+     "qty": 1
+    },
+    {
+     "name": "Sol Ring",
+     "qty": 1,
+     "scryfallId": "1abcafa9-0f27-482f-95a9-24520f0106b8"
+    },
+    {
+     "name": "Arcane Signet",
+     "qty": 1,
+     "scryfallId": "4c861c4c-0520-46d9-b281-63a1188417dc"
+    },
+    {
+     "name": "Rampant Growth",
+     "qty": 1
+    },
+    {
+     "name": "Nature's Lore",
+     "qty": 1
+    },
+    {
+     "name": "Farseek",
+     "qty": 1
+    },
+    {
+     "name": "Three Visits",
+     "qty": 1
+    },
+    {
+     "name": "Explore",
+     "qty": 1
+    },
+    {
+     "name": "Growth Spiral",
+     "qty": 1
+    },
+    {
+     "name": "Cultivate",
+     "qty": 1
+    },
+    {
+     "name": "Skyshroud Claim",
+     "qty": 1
+    },
+    {
+     "name": "Harrow",
+     "qty": 1
+    },
+    {
+     "name": "Sakura-Tribe Elder",
+     "qty": 1
+    },
+    {
+     "name": "Lotus Cobra",
+     "qty": 1
+    },
+    {
+     "name": "Oracle of Mul Daya",
+     "qty": 1
+    },
+    {
+     "name": "Case of the Locked Hothouse",
+     "qty": 1
+    },
+    {
+     "name": "Tatyova, Benthic Druid",
+     "qty": 1
+    },
+    {
+     "name": "Coiling Oracle",
+     "qty": 1
+    },
+    {
+     "name": "Eternal Witness",
+     "qty": 1
+    },
+    {
+     "name": "The Great Henge",
+     "qty": 1,
+     "scryfallId": "af915ed2-1f34-43f6-85f5-2430325b720f"
+    },
+    {
+     "name": "Ashaya, Soul of the Wild",
+     "qty": 1
+    },
+    {
+     "name": "Avenger of Zendikar",
+     "qty": 1
+    },
+    {
+     "name": "Scute Swarm",
+     "qty": 1
+    },
+    {
+     "name": "Rampaging Baloths",
+     "qty": 1
+    },
+    {
+     "name": "Tireless Provisioner",
+     "qty": 1
+    },
+    {
+     "name": "Retreat to Kazandu",
+     "qty": 1
+    },
+    {
+     "name": "Utopia Sprawl",
+     "qty": 1
+    },
+    {
+     "name": "Zendikar's Roil",
+     "qty": 1
+    },
+    {
+     "name": "Craterhoof Behemoth",
+     "qty": 1,
+     "scryfallId": "276f5cee-a501-4658-bd4d-7a044bf1ccbc"
+    },
+    {
+     "name": "Overwhelming Stampede",
+     "qty": 1,
+     "scryfallId": "2dd48f09-e9c7-4e93-b811-2158ae24c9fc"
+    },
+    {
+     "name": "Verdurous Gearhulk",
+     "qty": 1,
+     "scryfallId": "0130b99e-5b2f-4482-b141-752e59b72c31"
+    },
+    {
+     "name": "Wrenn and Seven",
+     "qty": 1
+    },
+    {
+     "name": "Nissa, Who Shakes the World",
+     "qty": 1
+    },
+    {
+     "name": "Hydroid Krasis",
+     "qty": 1
+    },
+    {
+     "name": "Aetherize",
+     "qty": 1
+    },
+    {
+     "name": "Beast Within",
+     "qty": 1,
+     "scryfallId": "cd6d61e9-239d-472b-a603-94290efbdad9"
+    },
+    {
+     "name": "Counterspell",
+     "qty": 1
+    },
+    {
+     "name": "Arcane Denial",
+     "qty": 1
+    },
+    {
+     "name": "Tyvar's Stand",
+     "qty": 1
+    },
+    {
+     "name": "Pongify",
+     "qty": 1
+    },
+    {
+     "name": "Rapid Hybridization",
+     "qty": 1
+    },
+    {
+     "name": "Krosan Grip",
+     "qty": 1
+    },
+    {
+     "name": "Whelming Wave",
+     "qty": 1
+    },
+    {
+     "name": "Swiftfoot Boots",
+     "qty": 1,
+     "scryfallId": "c193aab3-e53a-40ff-bd30-892170a88ff9"
+    },
+    {
+     "name": "Lightning Greaves",
+     "qty": 1
+    },
+    {
+     "name": "Heroic Intervention",
+     "qty": 1
+    },
+    {
+     "name": "Tamiyo's Safekeeping",
+     "qty": 1,
+     "scryfallId": "1d167110-e5dd-409f-8744-016c26a14f1d"
+    },
+    {
+     "name": "Snakeskin Veil",
+     "qty": 1
+    },
+    {
+     "name": "Simic Charm",
+     "qty": 1
+    },
+    {
+     "name": "Plasm Capture",
+     "qty": 1,
+     "scryfallId": "0ffe8485-d5fb-47cc-af53-6e0fd062b7a2"
+    },
+    {
+     "name": "Stonecoil Serpent",
+     "qty": 1,
+     "scryfallId": "b34bf7fd-9fe3-43e2-8cfe-7ce7cff08afe"
+    },
+    {
+     "name": "Druid Class",
+     "qty": 1
+    },
+    {
+     "name": "Wood Elves",
+     "qty": 1
+    },
+    {
+     "name": "Harmonize",
+     "qty": 1,
+     "scryfallId": "36bd3fb1-deeb-422e-a29e-b50e7aa3c334"
+    },
+    {
+     "name": "Dive Down",
+     "qty": 1
+    },
+    {
+     "name": "Ulvenwald Hydra",
+     "qty": 1
+    },
+    {
+     "name": "Exploration",
+     "qty": 1
+    },
+    {
+     "name": "Azusa, Lost but Seeking",
+     "qty": 1
+    },
+    {
+     "name": "Dryad of the Ilysian Grove",
+     "qty": 1
+    },
+    {
+     "name": "Ancient Greenwarden",
+     "qty": 1
+    },
+    {
+     "name": "Cultivator Colossus",
+     "qty": 1
+    },
+    {
+     "name": "Koma, Cosmos Serpent",
+     "qty": 1
+    },
+    {
+     "name": "Ramunap Excavator",
+     "qty": 1
+    },
+    {
+     "name": "Swan Song",
+     "qty": 1
+    },
+    {
+     "name": "Breeding Pool",
+     "qty": 1
+    },
+    {
+     "name": "Mystic Sanctuary",
+     "qty": 1
+    },
+    {
+     "name": "Dreamroot Cascade",
+     "qty": 1
+    },
+    {
+     "name": "Forest",
+     "qty": 13,
+     "scryfallId": "d232fcc2-12f6-401a-b1aa-ddff11cb9378"
+    },
+    {
+     "name": "Island",
+     "qty": 8,
+     "scryfallId": "b92ec9f6-a56d-40c6-aee2-7d5e1524c985"
+    }
+   ]
+  },
+  {
+   "id": "ghalta",
+   "commander": "Ghalta, Primal Hunger",
+   "name": "My Deck",
+   "colors": "G",
+   "updated": "2026-11-30",
+   "cards": [
+    {
+     "name": "Ghalta, Primal Hunger",
+     "qty": 1,
+     "scryfallId": "5d9951d1-3228-4d69-8e63-6e6f0a893a86"
+    },
+    {
+     "name": "Bonders' Enclave",
+     "qty": 1,
+     "scryfallId": "7cfeb33d-65c7-4aa2-a1d8-964e6cd73b82"
+    },
+    {
+     "name": "Forest",
+     "qty": 29,
+     "scryfallId": "d232fcc2-12f6-401a-b1aa-ddff11cb9378"
+    },
+    {
+     "name": "Mosswort Bridge",
+     "qty": 1,
+     "scryfallId": "94aff478-6040-4a13-be89-24e0edf1ffe5"
+    },
+    {
+     "name": "Rogue's Passage",
+     "qty": 1,
+     "scryfallId": "2e38a5d6-9e99-4ace-ad2b-8dced251a0f2"
+    },
+    {
+     "name": "Tranquil Thicket",
+     "qty": 1,
+     "scryfallId": "212bd0a7-c61a-403d-b898-2042b84b9020"
+    },
+    {
+     "name": "War Room",
+     "qty": 1,
+     "scryfallId": "b2593c45-585f-4eaf-bb08-e91a4fc2d425"
+    },
+    {
+     "name": "Rhonas's Monument",
+     "qty": 1,
+     "scryfallId": "5e00229b-80cb-4abc-929f-fc7c6fe1cd17"
+    },
+    {
+     "name": "Sol Ring",
+     "qty": 1,
+     "scryfallId": "1abcafa9-0f27-482f-95a9-24520f0106b8"
+    },
+    {
+     "name": "Swiftfoot Boots",
+     "qty": 1,
+     "scryfallId": "c193aab3-e53a-40ff-bd30-892170a88ff9"
+    },
+    {
+     "name": "Tangleweave Armor",
+     "qty": 1,
+     "scryfallId": "9fd7ac91-8f76-4fd1-afc5-9a3fd5ce6894"
+    },
+    {
+     "name": "Beast Within",
+     "qty": 1,
+     "scryfallId": "cd6d61e9-239d-472b-a603-94290efbdad9"
+    },
+    {
+     "name": "Bite Down",
+     "qty": 1,
+     "scryfallId": "179344e8-ffb5-4bc1-9e35-307b390da01f"
+    },
+    {
+     "name": "Collective Resistance",
+     "qty": 1,
+     "scryfallId": "1fa97b3c-7780-4f53-9b74-20e7f8e41602"
+    },
+    {
+     "name": "Ram Through",
+     "qty": 1,
+     "scryfallId": "33516226-4b97-4cd1-a47f-a9b40631daea"
+    },
+    {
+     "name": "Tamiyo's Safekeeping",
+     "qty": 1,
+     "scryfallId": "1d167110-e5dd-409f-8744-016c26a14f1d"
+    },
+    {
+     "name": "Harmonize",
+     "qty": 1,
+     "scryfallId": "36bd3fb1-deeb-422e-a29e-b50e7aa3c334"
+    },
+    {
+     "name": "Monstrous Onslaught",
+     "qty": 1,
+     "scryfallId": "99ae5d53-3485-4773-850f-61d30293280f"
+    },
+    {
+     "name": "Overwhelming Stampede",
+     "qty": 1,
+     "scryfallId": "2dd48f09-e9c7-4e93-b811-2158ae24c9fc"
+    },
+    {
+     "name": "Rishkar's Expertise",
+     "qty": 1,
+     "scryfallId": "c2354a0a-1fb6-4de3-bcc9-df5565b3ceba"
+    },
+    {
+     "name": "Beast Whisperer",
+     "qty": 1,
+     "scryfallId": "e08be63d-8e8e-4b7a-a5ad-f4df45ca6070"
+    },
+    {
+     "name": "Birds of Paradise",
+     "qty": 1,
+     "scryfallId": "31c9d029-c568-4728-bf74-9d02b6772f48"
+    },
+    {
+     "name": "Carnage Tyrant",
+     "qty": 1,
+     "scryfallId": "fb56d3be-40e8-42fc-9d07-c3effe757052"
+    },
+    {
+     "name": "Challenger Troll",
+     "qty": 1,
+     "scryfallId": "eae3c792-cc9c-4442-a15a-7bab50a30dff"
+    },
+    {
+     "name": "Dungrove Elder",
+     "qty": 1,
+     "scryfallId": "528fc1b2-62c9-4d83-bb43-58a59713a62b"
+    },
+    {
+     "name": "Elder Gargaroth",
+     "qty": 1,
+     "scryfallId": "be0d51ff-9a01-41bd-8e80-ee1e7117d695"
+    },
+    {
+     "name": "Elvish Mystic",
+     "qty": 1,
+     "scryfallId": "4b8a8685-6f30-4fa1-959a-75ffb8cd7fb0"
+    },
+    {
+     "name": "Fyndhorn Elves",
+     "qty": 1,
+     "scryfallId": "f9f617e9-4142-4c49-ad6e-aaaeee91d59c"
+    },
+    {
+     "name": "Garruk's Packleader",
+     "qty": 1,
+     "scryfallId": "0975d711-aebe-4e31-8e27-19368ec9873c"
+    },
+    {
+     "name": "Gigantosaurus",
+     "qty": 1,
+     "scryfallId": "22c1d3c2-f038-4eab-8d6d-0e1001ee81cb"
+    },
+    {
+     "name": "Goreclaw, Terror of Qal Sisma",
+     "qty": 1,
+     "scryfallId": "c7091f2e-1a10-48f0-881a-405b43634556"
+    },
+    {
+     "name": "Hulking Raptor",
+     "qty": 1,
+     "scryfallId": "10ddd8c1-6424-41cf-be1f-5fdc0b70a787"
+    },
+    {
+     "name": "Ilysian Caryatid",
+     "qty": 1,
+     "scryfallId": "c9dfb2e5-3ffe-4559-bdcb-50b98d4f16c6"
+    },
+    {
+     "name": "Llanowar Elves",
+     "qty": 1,
+     "scryfallId": "5368ce20-0970-4630-8c46-439db2231a39"
+    },
+    {
+     "name": "Llanowar Tribe",
+     "qty": 1,
+     "scryfallId": "9a373b9d-1c4c-4335-b7f8-30c5d6fef559"
+    },
+    {
+     "name": "Loot, Exuberant Explorer",
+     "qty": 1,
+     "scryfallId": "b3efa417-b093-4924-9ff3-be9c43c963a1"
+    },
+    {
+     "name": "Paradise Druid",
+     "qty": 1,
+     "scryfallId": "0e8f1205-fbe0-4a60-a215-172d94eba349"
+    },
+    {
+     "name": "Pugnacious Hammerskull",
+     "qty": 1,
+     "scryfallId": "f8676812-9ac5-4a99-9c19-6bfb8bd765a0"
+    },
+    {
+     "name": "Regal Imperiosaur",
+     "qty": 1,
+     "scryfallId": "c14646ba-8ac8-4bca-a2b3-67fc1f338f25"
+    },
+    {
+     "name": "Rhonas the Indomitable",
+     "qty": 1,
+     "scryfallId": "3bd07126-f507-4c8a-952f-d564bbb6526d"
+    },
+    {
+     "name": "Ripjaw Raptor",
+     "qty": 1,
+     "scryfallId": "0b384383-c069-40ab-b078-04d00c103963"
+    },
+    {
+     "name": "Rishkar, Peema Renegade",
+     "qty": 1,
+     "scryfallId": "f542fbf8-3700-4b86-83d8-d8bdf8f14285"
+    },
+    {
+     "name": "Scavenging Ooze",
+     "qty": 1,
+     "scryfallId": "7a4e636a-2926-4ee3-aae0-a5c784ce5edc"
+    },
+    {
+     "name": "Scrapshooter",
+     "qty": 1,
+     "scryfallId": "54816109-6152-44d6-8d6f-8c73aaa58049"
+    },
+    {
+     "name": "Steel Leaf Champion",
+     "qty": 1,
+     "scryfallId": "d5362bf5-de79-4ad8-866a-1c590998fc96"
+    },
+    {
+     "name": "Surrak and Goreclaw",
+     "qty": 1,
+     "scryfallId": "22f0a911-5a48-4da4-bb02-950babaead2c"
+    },
+    {
+     "name": "Surrak, the Hunt Caller",
+     "qty": 1,
+     "scryfallId": "a1864bc3-d829-4146-ba4e-87736b0daa41"
+    },
+    {
+     "name": "Terrian, World Tyrant",
+     "qty": 1,
+     "scryfallId": "d2066390-7947-425c-ab6e-933b56f6a47a"
+    },
+    {
+     "name": "Thrashing Brontodon",
+     "qty": 1,
+     "scryfallId": "d268088d-a929-44eb-804c-02d625a7b019"
+    },
+    {
+     "name": "Whisperer of the Wilds",
+     "qty": 1,
+     "scryfallId": "50d5f384-5a9e-4151-b3cf-2d68e6fa85f6"
+    },
+    {
+     "name": "Colossal Majesty",
+     "qty": 1,
+     "scryfallId": "2f545da8-0f7d-40e3-ace1-3bb8522f5b29"
+    },
+    {
+     "name": "Elemental Bond",
+     "qty": 1,
+     "scryfallId": "4d14aac7-3551-4837-a00e-74cb71667bbe"
+    },
+    {
+     "name": "Garruk's Uprising",
+     "qty": 1,
+     "scryfallId": "93ee55e0-9a2a-43f2-bd19-05e7ab04b262"
+    },
+    {
+     "name": "Kenrith's Transformation",
+     "qty": 1,
+     "scryfallId": "f265caeb-d1d2-4d95-ba38-9425482746e7"
+    },
+    {
+     "name": "Thickest in the Thicket",
+     "qty": 1,
+     "scryfallId": "2534da93-ef25-4020-bea5-d3f75bfc44f8"
+    },
+    {
+     "name": "Unnatural Growth",
+     "qty": 1,
+     "scryfallId": "48325111-3702-4521-b4c2-39177530e569"
+    },
+    {
+     "name": "Majestic Genesis",
+     "qty": 1
+    },
+    {
+     "name": "The Skullspore Nexus",
+     "qty": 1
+    },
+    {
+     "name": "Spry and Mighty",
+     "qty": 1
+    },
+    {
+     "name": "Season of Gathering",
+     "qty": 1
+    },
+    {
+     "name": "Contest of Claws",
+     "qty": 1
+    },
+    {
+     "name": "Cultivate",
+     "qty": 1
+    },
+    {
+     "name": "Return of the Wildspeaker",
+     "qty": 1
+    },
+    {
+     "name": "Topiary Stomper",
+     "qty": 1
+    },
+    {
+     "name": "Frenzied Baloth",
+     "qty": 1
+    },
+    {
+     "name": "Bridgeworks Battle",
+     "qty": 1,
+     "scryfallId": "ebef3db0-2b58-4581-a79c-fbca9a059e63"
+    },
+    {
+     "name": "Witch's Clinic",
+     "qty": 1,
+     "scryfallId": "60461a4f-a337-46b0-908f-fbd7479c235a"
+    },
+    {
+     "name": "Ghalta the Unstoppable",
+     "qty": 1,
+     "scryfallId": "1d535b5f-c916-4f16-89a7-9477578826d2"
+    },
+    {
+     "name": "Reliquary Tower",
+     "qty": 1
+    },
+    {
+     "name": "Elderscale Wurm",
+     "qty": 1,
+     "scryfallId": "20f3f63d-0f04-4945-9895-940c916a2547"
+    },
+    {
+     "name": "Scavenger Grounds",
+     "qty": 1,
+     "scryfallId": "a4e3f65d-8d73-4fd1-9de4-813ba6e40940"
+    },
+    {
+     "name": "Fauna Shaman",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "giada",
+   "commander": "Giada, Font of Hope",
+   "name": "My Deck",
+   "colors": "W",
+   "updated": "2026-11-30",
+   "cards": [
+    {
+     "name": "Giada, Font of Hope",
+     "qty": 1,
+     "scryfallId": "4ebc7622-08a1-4f43-92dd-8675d395e8f6"
+    },
+    {
+     "name": "Bonders' Enclave",
+     "qty": 1,
+     "scryfallId": "7cfeb33d-65c7-4aa2-a1d8-964e6cd73b82"
+    },
+    {
+     "name": "Plains",
+     "qty": 32,
+     "scryfallId": "ee86ac2f-f398-4422-8721-8ac859fbf5bc"
+    },
+    {
+     "name": "Radiant Fountain",
+     "qty": 1,
+     "scryfallId": "9ab17fb1-98ed-4c8e-985d-a453d236095d"
+    },
+    {
+     "name": "Secluded Steppe",
+     "qty": 1,
+     "scryfallId": "095bbeb1-edf4-485e-bd2f-2b8f48b7aaa3"
+    },
+    {
+     "name": "Seraph Sanctuary",
+     "qty": 1,
+     "scryfallId": "cef8e044-6cc0-4988-9d5f-bf9a0ab1c66f"
+    },
+    {
+     "name": "Temple of the False God",
+     "qty": 1,
+     "scryfallId": "f1cb4775-8e14-4c83-a417-40d1432ac90a"
+    },
+    {
+     "name": "War Room",
+     "qty": 1,
+     "scryfallId": "b2593c45-585f-4eaf-bb08-e91a4fc2d425"
+    },
+    {
+     "name": "Austere Command",
+     "qty": 1,
+     "scryfallId": "a47d6756-400c-4d45-8708-8a8e95c926c8"
+    },
+    {
+     "name": "Cleansing Nova",
+     "qty": 1,
+     "scryfallId": "81096eba-ad0a-4fa8-8d56-5a1ea9a9155b"
+    },
+    {
+     "name": "Cut a Deal",
+     "qty": 1,
+     "scryfallId": "b42f5488-949f-434a-a9cf-c98e070d6a7f"
+    },
+    {
+     "name": "Day of Judgment",
+     "qty": 1,
+     "scryfallId": "3b3307b6-e597-4f2c-8ad8-f8602e0ac461"
+    },
+    {
+     "name": "Defy Death",
+     "qty": 1,
+     "scryfallId": "46643da0-44a9-4df5-a7d0-076af2c7c132"
+    },
+    {
+     "name": "Exorcise",
+     "qty": 1,
+     "scryfallId": "be5b4b1d-fd4e-4783-9393-85e08d9ae0df"
+    },
+    {
+     "name": "Secret Rendezvous",
+     "qty": 1,
+     "scryfallId": "c62d5dc4-f89c-43a9-924c-5d7361ddfacb"
+    },
+    {
+     "name": "Arcane Signet",
+     "qty": 1,
+     "scryfallId": "4c861c4c-0520-46d9-b281-63a1188417dc"
+    },
+    {
+     "name": "Commander's Sphere",
+     "qty": 1,
+     "scryfallId": "a2f126c3-ef62-421b-8d3e-2ae2f2d4f000"
+    },
+    {
+     "name": "Endless Atlas",
+     "qty": 1,
+     "scryfallId": "1718ebac-641f-4115-bb13-d58732cf3464"
+    },
+    {
+     "name": "Heraldic Banner",
+     "qty": 1,
+     "scryfallId": "eb25d007-aeff-4282-9623-621302b99bfe"
+    },
+    {
+     "name": "Marble Diamond",
+     "qty": 1,
+     "scryfallId": "103029b9-4b0e-47c7-a714-ff93fc2ba66b"
+    },
+    {
+     "name": "Mind Stone",
+     "qty": 1,
+     "scryfallId": "62901ae9-98dd-466b-8358-f5abd765b3c0"
+    },
+    {
+     "name": "Patchwork Banner",
+     "qty": 1,
+     "scryfallId": "205c527c-0055-4d2a-86b1-18d1c58a898d"
+    },
+    {
+     "name": "Sol Ring",
+     "qty": 1,
+     "scryfallId": "1abcafa9-0f27-482f-95a9-24520f0106b8"
+    },
+    {
+     "name": "Swiftfoot Boots",
+     "qty": 1,
+     "scryfallId": "c193aab3-e53a-40ff-bd30-892170a88ff9"
+    },
+    {
+     "name": "Tome of Legends",
+     "qty": 1,
+     "scryfallId": "08b0d5aa-8d76-4951-a326-0f4078fdfd28"
+    },
+    {
+     "name": "Vanquisher's Banner",
+     "qty": 1,
+     "scryfallId": "8eae5f95-909e-4de7-b767-8a16bdba5ede"
+    },
+    {
+     "name": "Destroy Evil",
+     "qty": 1,
+     "scryfallId": "c927db80-2711-4546-970e-7c2e89a0fb2f"
+    },
+    {
+     "name": "Fateful Absence",
+     "qty": 1,
+     "scryfallId": "168a41be-fa21-4d09-baf8-af3afd516d9b"
+    },
+    {
+     "name": "Invoke the Divine",
+     "qty": 1,
+     "scryfallId": "2d9d2b52-8f33-4936-927a-4c71ddd8acb8"
+    },
+    {
+     "name": "Swords to Plowshares",
+     "qty": 1,
+     "scryfallId": "06554274-78ee-4bfc-b203-b81cb4639427"
+    },
+    {
+     "name": "Valorous Stance",
+     "qty": 1,
+     "scryfallId": "16a9ebf9-694e-484b-a1b0-adf5192ca7a7"
+    },
+    {
+     "name": "Always Watching",
+     "qty": 1,
+     "scryfallId": "1c9a58d6-e1d8-4f9a-816f-d5ba7c84ca3e"
+    },
+    {
+     "name": "Angelic Destiny",
+     "qty": 1,
+     "scryfallId": "a8c5b900-650b-4655-b8f8-a7d454b20207"
+    },
+    {
+     "name": "Court of Grace",
+     "qty": 1,
+     "scryfallId": "f0deb485-4895-4a3e-b1a7-e3c969593f97"
+    },
+    {
+     "name": "Grasp of Fate",
+     "qty": 1,
+     "scryfallId": "808b7b00-7072-4587-8383-2bf64a9bb38b"
+    },
+    {
+     "name": "Search the Premises",
+     "qty": 1,
+     "scryfallId": "ec91933d-8da0-4044-87d3-52d509756e7d"
+    },
+    {
+     "name": "Angel of Finality",
+     "qty": 1,
+     "scryfallId": "ed1e014c-8cf9-4193-ac8e-86a7b2311f59"
+    },
+    {
+     "name": "Angel of Vitality",
+     "qty": 1,
+     "scryfallId": "dbb38f33-9f51-48cb-9f69-9a62f2c4b907"
+    },
+    {
+     "name": "Angel of the Ruins",
+     "qty": 1,
+     "scryfallId": "3a3f00d5-5847-4fc8-8c76-81ea11ce4376"
+    },
+    {
+     "name": "Angelic Field Marshal",
+     "qty": 1,
+     "scryfallId": "b4f751ad-336d-479a-b63c-d2d193a42ccf"
+    },
+    {
+     "name": "Angelic Sleuth",
+     "qty": 1,
+     "scryfallId": "68905611-fb68-421a-84b6-b41e379a6361"
+    },
+    {
+     "name": "Archangel of Tithes",
+     "qty": 1,
+     "scryfallId": "5699c00b-99a0-4db6-a592-e93efbe391bf"
+    },
+    {
+     "name": "Bishop of Wings",
+     "qty": 1,
+     "scryfallId": "e4a34101-1be3-44ae-b709-f0398998d4c4"
+    },
+    {
+     "name": "Dazzling Angel",
+     "qty": 1,
+     "scryfallId": "a1a8cc0d-c2ac-4dfe-a0a1-996bfadb7d54"
+    },
+    {
+     "name": "Emeria Shepherd",
+     "qty": 1,
+     "scryfallId": "08ef3822-592f-456f-823d-a4d5cc85ddf9"
+    },
+    {
+     "name": "Exemplar of Light",
+     "qty": 1,
+     "scryfallId": "4331836b-fa3c-4505-9361-a0b82aef63f5"
+    },
+    {
+     "name": "Firemane Commando",
+     "qty": 1,
+     "scryfallId": "62cef25e-0a24-43f8-9d88-53f9d38c854f"
+    },
+    {
+     "name": "Herald of Eternal Dawn",
+     "qty": 1,
+     "scryfallId": "bdcddceb-6b5e-4c19-9069-457c3736932d"
+    },
+    {
+     "name": "Herald of War",
+     "qty": 1,
+     "scryfallId": "5bba2910-975b-46d4-9d50-4d9a83caaa77"
+    },
+    {
+     "name": "Inspiring Overseer",
+     "qty": 1,
+     "scryfallId": "d04d0a9b-a5a7-423a-bc27-8ea9b2cbff75"
+    },
+    {
+     "name": "Linvala, the Preserver",
+     "qty": 1,
+     "scryfallId": "3c31c48d-7833-4235-bc49-7e12a4ed607a"
+    },
+    {
+     "name": "Lyra Dawnbringer",
+     "qty": 1,
+     "scryfallId": "15e10422-44e9-421c-b9ec-4006245f71a2"
+    },
+    {
+     "name": "Merchant of Truth",
+     "qty": 1,
+     "scryfallId": "45cb7d19-0cdb-4e6a-b1ba-59c74306105b"
+    },
+    {
+     "name": "Metallic Mimic",
+     "qty": 1,
+     "scryfallId": "97021da6-7008-4271-a83b-459e5c9691fa"
+    },
+    {
+     "name": "Metropolis Reformer",
+     "qty": 1,
+     "scryfallId": "2ea3aa21-0999-4178-928a-5216b66b1a24"
+    },
+    {
+     "name": "Norn's Choirmaster",
+     "qty": 1,
+     "scryfallId": "c7459da4-1081-4550-88c4-936f3662c5c8"
+    },
+    {
+     "name": "Reya Dawnbringer",
+     "qty": 1,
+     "scryfallId": "8384c346-17f5-458f-bd56-6b0f04d6f375"
+    },
+    {
+     "name": "Righteous Valkyrie",
+     "qty": 1,
+     "scryfallId": "c43a1592-2d28-4244-a579-4deab02e92b5"
+    },
+    {
+     "name": "Segovian Angel",
+     "qty": 1,
+     "scryfallId": "675c227e-3da0-452c-aea2-5c9a7c55f5ca"
+    },
+    {
+     "name": "Sephara, Sky's Blade",
+     "qty": 1,
+     "scryfallId": "dd9723a6-51e1-41c3-9fbd-3e18c3ffead3"
+    },
+    {
+     "name": "Seraph of the Sword",
+     "qty": 1,
+     "scryfallId": "3dbfbdba-52d0-4b49-8c86-8f1686e2285b"
+    },
+    {
+     "name": "Serra Avenger",
+     "qty": 1,
+     "scryfallId": "fd18cc57-9c28-4cd5-9ac0-389c4992eaff"
+    },
+    {
+     "name": "Speaker of the Heavens",
+     "qty": 1,
+     "scryfallId": "2c4d0c8c-5bf7-494f-859b-334ff54b16eb"
+    },
+    {
+     "name": "Starnheim Aspirant",
+     "qty": 1,
+     "scryfallId": "5a99580f-bdf5-41fd-8281-c615c6568826"
+    },
+    {
+     "name": "Sunblast Angel",
+     "qty": 1,
+     "scryfallId": "2b5e1bb7-14a3-4737-bdac-8da4c3746e7d"
+    },
+    {
+     "name": "Thraben Watcher",
+     "qty": 1,
+     "scryfallId": "0b85b4a9-ce44-443f-9a5d-4b75fcbad076"
+    },
+    {
+     "name": "Vanguard Seraph",
+     "qty": 1,
+     "scryfallId": "e545bc61-02f9-4f3f-b5ba-f9d32ea515d2"
+    },
+    {
+     "name": "Wojek Investigator",
+     "qty": 1,
+     "scryfallId": "59f11982-7822-4847-ab0f-de2022e750a7"
+    },
+    {
+     "name": "Youthful Valkyrie",
+     "qty": 1,
+     "scryfallId": "9577d16a-e6ed-4d98-b90f-2abfc9b9586a"
+    }
+   ]
+  },
+  {
+   "id": "najeela",
+   "commander": "Najeela, the Blade-Blossom",
+   "name": "My Deck",
+   "colors": "BGRUW",
+   "updated": "",
+   "cards": [
+    {
+     "name": "Najeela, the Blade-Blossom",
+     "qty": 1
+    },
+    {
+     "name": "Elvish Spirit Guide",
+     "qty": 1
+    },
+    {
+     "name": "Simian Spirit Guide",
+     "qty": 1
+    },
+    {
+     "name": "Birds of Paradise",
+     "qty": 1,
+     "scryfallId": "31c9d029-c568-4728-bf74-9d02b6772f48"
+    },
+    {
+     "name": "Delighted Halfling",
+     "qty": 1
+    },
+    {
+     "name": "Esper Sentinel",
+     "qty": 1
+    },
+    {
+     "name": "Ignoble Hierarch",
+     "qty": 1
+    },
+    {
+     "name": "Noble Hierarch",
+     "qty": 1
+    },
+    {
+     "name": "Ragavan, Nimble Pilferer",
+     "qty": 1
+    },
+    {
+     "name": "Tinder Wall",
+     "qty": 1
+    },
+    {
+     "name": "Hexing Squelcher",
+     "qty": 1
+    },
+    {
+     "name": "Lotho, Corrupt Shirriff",
+     "qty": 1
+    },
+    {
+     "name": "Samut, Tyrant of Naktamun",
+     "qty": 1
+    },
+    {
+     "name": "Thassa's Oracle",
+     "qty": 1
+    },
+    {
+     "name": "Voice of Victory",
+     "qty": 1
+    },
+    {
+     "name": "Derevi, Empyrial Tactician",
+     "qty": 1
+    },
+    {
+     "name": "Kutzil, Malamet Exemplar",
+     "qty": 1
+    },
+    {
+     "name": "Ranger-Captain of Eos",
+     "qty": 1
+    },
+    {
+     "name": "Samut, Vizier of Naktamun",
+     "qty": 1
+    },
+    {
+     "name": "Grim Hireling",
+     "qty": 1
+    },
+    {
+     "name": "Gamble",
+     "qty": 1
+    },
+    {
+     "name": "Green Sun's Zenith",
+     "qty": 1
+    },
+    {
+     "name": "Rite of Flame",
+     "qty": 1
+    },
+    {
+     "name": "Demonic Tutor",
+     "qty": 1,
+     "scryfallId": "881e5922-b464-4a1a-b074-664bd6c0a7f6"
+    },
+    {
+     "name": "Diabolic Intent",
+     "qty": 1
+    },
+    {
+     "name": "Warrior's Oath",
+     "qty": 1
+    },
+    {
+     "name": "Eldritch Evolution",
+     "qty": 1
+    },
+    {
+     "name": "Mnemonic Betrayal",
+     "qty": 1
+    },
+    {
+     "name": "Sevinne's Reclamation",
+     "qty": 1
+    },
+    {
+     "name": "Culling Ritual",
+     "qty": 1
+    },
+    {
+     "name": "Deflecting Swat",
+     "qty": 1
+    },
+    {
+     "name": "Fierce Guardianship",
+     "qty": 1
+    },
+    {
+     "name": "Force of Will",
+     "qty": 1
+    },
+    {
+     "name": "Mental Misstep",
+     "qty": 1
+    },
+    {
+     "name": "Mindbreak Trap",
+     "qty": 1
+    },
+    {
+     "name": "Pact of Negation",
+     "qty": 1
+    },
+    {
+     "name": "Summoner's Pact",
+     "qty": 1
+    },
+    {
+     "name": "Chain of Vapor",
+     "qty": 1
+    },
+    {
+     "name": "Culling the Weak",
+     "qty": 1
+    },
+    {
+     "name": "Dark Ritual",
+     "qty": 1,
+     "scryfallId": "48cb9467-657e-453f-afc8-1bf7121570ad"
+    },
+    {
+     "name": "Demonic Consultation",
+     "qty": 1
+    },
+    {
+     "name": "Enlightened Tutor",
+     "qty": 1
+    },
+    {
+     "name": "Flusterstorm",
+     "qty": 1
+    },
+    {
+     "name": "Mystical Tutor",
+     "qty": 1
+    },
+    {
+     "name": "Silence",
+     "qty": 1
+    },
+    {
+     "name": "Swords to Plowshares",
+     "qty": 1,
+     "scryfallId": "06554274-78ee-4bfc-b203-b81cb4639427"
+    },
+    {
+     "name": "Vampiric Tutor",
+     "qty": 1
+    },
+    {
+     "name": "Veil of Summer",
+     "qty": 1
+    },
+    {
+     "name": "Worldly Tutor",
+     "qty": 1
+    },
+    {
+     "name": "Brain Freeze",
+     "qty": 1
+    },
+    {
+     "name": "Eladamri's Call",
+     "qty": 1
+    },
+    {
+     "name": "Final Fortune",
+     "qty": 1
+    },
+    {
+     "name": "Lim-Dûl's Vault",
+     "qty": 1
+    },
+    {
+     "name": "Manamorphose",
+     "qty": 1
+    },
+    {
+     "name": "Tainted Pact",
+     "qty": 1
+    },
+    {
+     "name": "Intuition",
+     "qty": 1
+    },
+    {
+     "name": "Ad Nauseam",
+     "qty": 1
+    },
+    {
+     "name": "Chrome Mox",
+     "qty": 1
+    },
+    {
+     "name": "Lion's Eye Diamond",
+     "qty": 1
+    },
+    {
+     "name": "Lotus Petal",
+     "qty": 1
+    },
+    {
+     "name": "Mox Amber",
+     "qty": 1
+    },
+    {
+     "name": "Mox Diamond",
+     "qty": 1
+    },
+    {
+     "name": "Mox Opal",
+     "qty": 1
+    },
+    {
+     "name": "Mana Vault",
+     "qty": 1
+    },
+    {
+     "name": "Sol Ring",
+     "qty": 1,
+     "scryfallId": "1abcafa9-0f27-482f-95a9-24520f0106b8"
+    },
+    {
+     "name": "Arcane Signet",
+     "qty": 1,
+     "scryfallId": "4c861c4c-0520-46d9-b281-63a1188417dc"
+    },
+    {
+     "name": "Fellwar Stone",
+     "qty": 1
+    },
+    {
+     "name": "Wishclaw Talisman",
+     "qty": 1,
+     "scryfallId": "e867f2d6-e43f-4500-86b4-079ff5c106d1"
+    },
+    {
+     "name": "Mystic Remora",
+     "qty": 1
+    },
+    {
+     "name": "Gleaming Splendor",
+     "qty": 1
+    },
+    {
+     "name": "Underworld Breach",
+     "qty": 1
+    },
+    {
+     "name": "Rhystic Study",
+     "qty": 1,
+     "scryfallId": "9f37c5b6-a59c-45cd-9a99-e9357fe9ea1b"
+    },
+    {
+     "name": "Ancient Tomb",
+     "qty": 1
+    },
+    {
+     "name": "Arid Mesa",
+     "qty": 1
+    },
+    {
+     "name": "Badlands",
+     "qty": 1,
+     "scryfallId": "56058359-3c0b-49db-a0ce-9ded4c3f4372"
+    },
+    {
+     "name": "Bayou",
+     "qty": 1
+    },
+    {
+     "name": "Bloodstained Mire",
+     "qty": 1
+    },
+    {
+     "name": "City of Brass",
+     "qty": 1
+    },
+    {
+     "name": "City of Traitors",
+     "qty": 1
+    },
+    {
+     "name": "Command Tower",
+     "qty": 1,
+     "scryfallId": "9ac9c12b-5135-4124-b01b-336560907940"
+    },
+    {
+     "name": "Exotic Orchard",
+     "qty": 1,
+     "scryfallId": "47c2b572-b54a-444c-8d74-b005e94d751f"
+    },
+    {
+     "name": "Flooded Strand",
+     "qty": 1
+    },
+    {
+     "name": "Gemstone Caverns",
+     "qty": 1
+    },
+    {
+     "name": "Mana Confluence",
+     "qty": 1
+    },
+    {
+     "name": "Marsh Flats",
+     "qty": 1
+    },
+    {
+     "name": "Misty Rainforest",
+     "qty": 1
+    },
+    {
+     "name": "Plateau",
+     "qty": 1
+    },
+    {
+     "name": "Polluted Delta",
+     "qty": 1
+    },
+    {
+     "name": "Savannah",
+     "qty": 1
+    },
+    {
+     "name": "Scalding Tarn",
+     "qty": 1
+    },
+    {
+     "name": "Scrubland",
+     "qty": 1
+    },
+    {
+     "name": "Taiga",
+     "qty": 1
+    },
+    {
+     "name": "Tarnished Citadel",
+     "qty": 1
+    },
+    {
+     "name": "Tropical Island",
+     "qty": 1
+    },
+    {
+     "name": "Tundra",
+     "qty": 1
+    },
+    {
+     "name": "Underground Sea",
+     "qty": 1
+    },
+    {
+     "name": "Verdant Catacombs",
+     "qty": 1
+    },
+    {
+     "name": "Volcanic Island",
+     "qty": 1
+    },
+    {
+     "name": "Windswept Heath",
+     "qty": 1
+    },
+    {
+     "name": "Wooded Foothills",
+     "qty": 1
+    }
+   ]
+  },
+  {
+   "id": "zhulodok",
+   "commander": "Zhulodok, Void Gorger",
+   "name": "My Deck",
+   "colors": "",
+   "updated": "",
+   "cards": [
+    {
+     "name": "Zhulodok, Void Gorger",
+     "qty": 1
+    },
+    {
+     "name": "Eldrazi Temple",
+     "qty": 1
+    },
+    {
+     "name": "Urza's Tower",
+     "qty": 1
+    },
+    {
+     "name": "Urza's Mine",
+     "qty": 1
+    },
+    {
+     "name": "Urza's Power Plant",
+     "qty": 1
+    },
+    {
+     "name": "Shrine of the Forsaken Gods",
+     "qty": 1
+    },
+    {
+     "name": "Temple of the False God",
+     "qty": 1,
+     "scryfallId": "f1cb4775-8e14-4c83-a417-40d1432ac90a"
+    },
+    {
+     "name": "Sanctum of Ugin",
+     "qty": 1,
+     "scryfallId": "86798d03-9f2d-46bd-a660-13c8dd5535ce"
+    },
+    {
+     "name": "Reliquary Tower",
+     "qty": 1
+    },
+    {
+     "name": "Rogue's Passage",
+     "qty": 1,
+     "scryfallId": "2e38a5d6-9e99-4ace-ad2b-8dced251a0f2"
+    },
+    {
+     "name": "Bonders' Enclave",
+     "qty": 1,
+     "scryfallId": "7cfeb33d-65c7-4aa2-a1d8-964e6cd73b82"
+    },
+    {
+     "name": "War Room",
+     "qty": 1,
+     "scryfallId": "b2593c45-585f-4eaf-bb08-e91a4fc2d425"
+    },
+    {
+     "name": "Scavenger Grounds",
+     "qty": 1,
+     "scryfallId": "a4e3f65d-8d73-4fd1-9de4-813ba6e40940"
+    },
+    {
+     "name": "Arch of Orazca",
+     "qty": 1
+    },
+    {
+     "name": "Mutavault",
+     "qty": 1
+    },
+    {
+     "name": "Mishra's Factory",
+     "qty": 1,
+     "scryfallId": "ade01a16-65f1-4b50-ab9a-98e9bbf9f57d"
+    },
+    {
+     "name": "Radiant Fountain",
+     "qty": 1,
+     "scryfallId": "9ab17fb1-98ed-4c8e-985d-a453d236095d"
+    },
+    {
+     "name": "Darksteel Citadel",
+     "qty": 1,
+     "scryfallId": "81fa276c-c735-44c6-920a-40eb7a05ec9b"
+    },
+    {
+     "name": "Crystal Grotto",
+     "qty": 1
+    },
+    {
+     "name": "Ash Barrens",
+     "qty": 1,
+     "scryfallId": "77df073b-49dc-4743-82a3-d595bc938761"
+    },
+    {
+     "name": "Evolving Wilds",
+     "qty": 1,
+     "scryfallId": "351f791c-4bee-4fce-aee4-d0214ca0c945"
+    },
+    {
+     "name": "Sol Ring",
+     "qty": 1,
+     "scryfallId": "1abcafa9-0f27-482f-95a9-24520f0106b8"
+    },
+    {
+     "name": "Mind Stone",
+     "qty": 1,
+     "scryfallId": "62901ae9-98dd-466b-8358-f5abd765b3c0"
+    },
+    {
+     "name": "Thought Vessel",
+     "qty": 1,
+     "scryfallId": "5c617d99-354a-4586-9a09-1671c0e88754"
+    },
+    {
+     "name": "Everflowing Chalice",
+     "qty": 1,
+     "scryfallId": "f4cb8ada-49b6-4cc1-ba46-4b90896f7a8b"
+    },
+    {
+     "name": "Worn Powerstone",
+     "qty": 1
+    },
+    {
+     "name": "Hedron Archive",
+     "qty": 1
+    },
+    {
+     "name": "Thran Dynamo",
+     "qty": 1
+    },
+    {
+     "name": "Basalt Monolith",
+     "qty": 1
+    },
+    {
+     "name": "Palladium Myr",
+     "qty": 1
+    },
+    {
+     "name": "Solemn Simulacrum",
+     "qty": 1,
+     "scryfallId": "246d2ce1-6926-4acc-810a-4894dc346b8b"
+    },
+    {
+     "name": "Burnished Hart",
+     "qty": 1
+    },
+    {
+     "name": "Warden of Geometries",
+     "qty": 1
+    },
+    {
+     "name": "Kozilek's Channeler",
+     "qty": 1
+    },
+    {
+     "name": "Mind's Eye",
+     "qty": 1
+    },
+    {
+     "name": "Mystic Forge",
+     "qty": 1
+    },
+    {
+     "name": "Idol of Oblivion",
+     "qty": 1
+    },
+    {
+     "name": "Skullclamp",
+     "qty": 1
+    },
+    {
+     "name": "Echoes of Eternity",
+     "qty": 1
+    },
+    {
+     "name": "Karn, Scion of Urza",
+     "qty": 1
+    },
+    {
+     "name": "Eldrazi Mimic",
+     "qty": 1
+    },
+    {
+     "name": "It That Heralds the End",
+     "qty": 1
+    },
+    {
+     "name": "Glaring Fleshraker",
+     "qty": 1
+    },
+    {
+     "name": "Matter Reshaper",
+     "qty": 1
+    },
+    {
+     "name": "Thought-Knot Seer",
+     "qty": 1
+    },
+    {
+     "name": "Reality Smasher",
+     "qty": 1
+    },
+    {
+     "name": "Endbringer",
+     "qty": 1
+    },
+    {
+     "name": "Oblivion Sower",
+     "qty": 1
+    },
+    {
+     "name": "Conduit of Ruin",
+     "qty": 1
+    },
+    {
+     "name": "Precursor Golem",
+     "qty": 1,
+     "scryfallId": "1c4625ad-1c83-4095-a5a2-0fc9fa4dd5f2"
+    },
+    {
+     "name": "Hangarback Walker",
+     "qty": 1
+    },
+    {
+     "name": "Stonecoil Serpent",
+     "qty": 1,
+     "scryfallId": "b34bf7fd-9fe3-43e2-8cfe-7ce7cff08afe"
+    },
+    {
+     "name": "Ugin, the Ineffable",
+     "qty": 1
+    },
+    {
+     "name": "Swiftfoot Boots",
+     "qty": 1,
+     "scryfallId": "c193aab3-e53a-40ff-bd30-892170a88ff9"
+    },
+    {
+     "name": "Lightning Greaves",
+     "qty": 1
+    },
+    {
+     "name": "Darksteel Plate",
+     "qty": 1
+    },
+    {
+     "name": "Etched Champion",
+     "qty": 1,
+     "scryfallId": "ab2242c2-7379-4fff-a745-d180685da6db"
+    },
+    {
+     "name": "Warping Wail",
+     "qty": 1
+    },
+    {
+     "name": "Spatial Contortion",
+     "qty": 1
+    },
+    {
+     "name": "Titan's Presence",
+     "qty": 1
+    },
+    {
+     "name": "Unstable Obelisk",
+     "qty": 1
+    },
+    {
+     "name": "Introduction to Annihilation",
+     "qty": 1
+    },
+    {
+     "name": "Skittering Invasion",
+     "qty": 1
+    },
+    {
+     "name": "Ulamog's Crusher",
+     "qty": 1
+    },
+    {
+     "name": "Eldrazi Devastator",
+     "qty": 1
+    },
+    {
+     "name": "Bane of Bala Ged",
+     "qty": 1
+    },
+    {
+     "name": "Breaker of Creation",
+     "qty": 1
+    },
+    {
+     "name": "Artisan of Kozilek",
+     "qty": 1
+    },
+    {
+     "name": "Desolation Twin",
+     "qty": 1
+    },
+    {
+     "name": "Spine of Ish Sah",
+     "qty": 1
+    },
+    {
+     "name": "Pathrazer of Ulamog",
+     "qty": 1
+    },
+    {
+     "name": "Darksteel Colossus",
+     "qty": 1
+    },
+    {
+     "name": "Myr Battlesphere",
+     "qty": 1
+    },
+    {
+     "name": "Meteor Golem",
+     "qty": 1
+    },
+    {
+     "name": "Scour from Existence",
+     "qty": 1
+    },
+    {
+     "name": "All Is Dust",
+     "qty": 1
+    },
+    {
+     "name": "Not of This World",
+     "qty": 1
+    },
+    {
+     "name": "Pentavus",
+     "qty": 1,
+     "scryfallId": "90450177-4ed6-41e6-9917-70a0720bb84c"
+    },
+    {
+     "name": "Blightsteel Colossus",
+     "qty": 1,
+     "scryfallId": "7928bb14-7631-4830-a756-26d1ea832ba2"
+    },
+    {
+     "name": "Wastes",
+     "qty": 13
+    },
+    {
+     "name": "Eye of Ugin",
+     "qty": 1
+    },
+    {
+     "name": "Ugin's Labyrinth",
+     "qty": 1
+    },
+    {
+     "name": "Darksteel Monolith",
+     "qty": 1
+    },
+    {
+     "name": "Walking Ballista",
+     "qty": 1
+    },
+    {
+     "name": "Wurmcoil Engine",
+     "qty": 1
+    },
+    {
+     "name": "Kozilek, the Great Distortion",
+     "qty": 1
+    },
+    {
+     "name": "Emrakul, the World Anew",
+     "qty": 1
+    },
+    {
+     "name": "Kozilek's Command",
+     "qty": 1
+    }
+   ]
+  }
+ ],
+ "sixty": [
+  {
+   "id": "duel-nicol-bolas",
+   "name": "Nicol Bolas (Duel Decks: Ajani vs. Nicol Bolas)",
+   "colors": "UBR",
+   "enabled": false,
+   "cards": [
+    {
+     "name": "Nicol Bolas, Planeswalker",
+     "qty": 1,
+     "scryfallId": "4d156ed8-ca04-43ca-887e-6c411bf6332e"
+    },
+    {
+     "name": "Blazing Specter",
+     "qty": 1,
+     "scryfallId": "ad22937d-f56a-4a2b-b98e-0214f19d4350"
+    },
+    {
+     "name": "Brackwater Elemental",
+     "qty": 1,
+     "scryfallId": "a96f2106-3524-4fc0-85df-8cf9d0901ea8"
+    },
+    {
+     "name": "Dimir Cutpurse",
+     "qty": 1,
+     "scryfallId": "b50f7d5f-8b4d-46d4-86ce-92fbc475c039"
+    },
+    {
+     "name": "Fire-Field Ogre",
+     "qty": 1,
+     "scryfallId": "0d023dd3-e92f-4b8a-a178-b60db018bf2a"
+    },
+    {
+     "name": "Hellfire Mongrel",
+     "qty": 2,
+     "scryfallId": "27194865-1305-4fbd-8d84-c5201ad0210e"
+    },
+    {
+     "name": "Igneous Pouncer",
+     "qty": 1,
+     "scryfallId": "b5a0be3b-ca79-45b9-8e9b-308d93d7ea54"
+    },
+    {
+     "name": "Jhessian Zombies",
+     "qty": 1,
+     "scryfallId": "82afe98a-1b57-4fe4-8c8c-c8995c313410"
+    },
+    {
+     "name": "Morgue Toad",
+     "qty": 1,
+     "scryfallId": "a58ee3b2-45db-48b5-b8fd-f8b9468b17b6"
+    },
+    {
+     "name": "Moroii",
+     "qty": 1,
+     "scryfallId": "9f8fb89d-5a6a-487f-bd6a-8d3a6b7a409c"
+    },
+    {
+     "name": "Nightscape Familiar",
+     "qty": 1,
+     "scryfallId": "cf0ac499-c72a-4b9b-b028-ec498d4984fd"
+    },
+    {
+     "name": "Ogre Savant",
+     "qty": 1,
+     "scryfallId": "f0f2502d-473d-4481-9d3a-a3a502059019"
+    },
+    {
+     "name": "Shriekmaw",
+     "qty": 1,
+     "scryfallId": "5aa05888-8766-4443-b4bb-b42150ccc0ec"
+    },
+    {
+     "name": "Slavering Nulls",
+     "qty": 1,
+     "scryfallId": "a8ead2b6-3bf7-4881-a154-06ab2558052b"
+    },
+    {
+     "name": "Steamcore Weird",
+     "qty": 1,
+     "scryfallId": "8aee6138-5cc0-4479-add6-28fc0a062254"
+    },
+    {
+     "name": "Surveilling Sprite",
+     "qty": 1,
+     "scryfallId": "97265692-3b45-47f4-9e9f-e78751240007"
+    },
+    {
+     "name": "Cruel Ultimatum",
+     "qty": 1,
+     "scryfallId": "8eace656-3020-49c3-bbb9-8cc312404fba"
+    },
+    {
+     "name": "Deep Analysis",
+     "qty": 1,
+     "scryfallId": "98d709ea-ca38-4056-816b-2a7d0a960296"
+    },
+    {
+     "name": "Pain // Suffering",
+     "qty": 1,
+     "scryfallId": "d61af2e9-754d-48a6-8708-e5b54037f1bf"
+    },
+    {
+     "name": "Profane Command",
+     "qty": 1,
+     "scryfallId": "121774cf-3a64-4b5e-8b77-ff683722731c"
+    },
+    {
+     "name": "Rise // Fall",
+     "qty": 1,
+     "scryfallId": "37257329-5946-44df-9f5a-50bd38b6a151"
+    },
+    {
+     "name": "Slave of Bolas",
+     "qty": 1,
+     "scryfallId": "7fb1709e-1805-48de-a6c7-943c15562928"
+    },
+    {
+     "name": "Agonizing Demise",
+     "qty": 1,
+     "scryfallId": "b7621aab-4839-45ef-bfa2-9aa2417bbec0"
+    },
+    {
+     "name": "Countersquall",
+     "qty": 1,
+     "scryfallId": "2b645d74-420e-45e5-aa82-ba3a8dfdd9a0"
+    },
+    {
+     "name": "Grixis Charm",
+     "qty": 1,
+     "scryfallId": "fa22f972-39c2-4e18-878d-bd091dfb9877"
+    },
+    {
+     "name": "Recoil",
+     "qty": 1,
+     "scryfallId": "225f700c-fdf6-41ea-a091-36b0f75f0211"
+    },
+    {
+     "name": "Spite // Malice",
+     "qty": 1,
+     "scryfallId": "5e50dd95-0f65-4150-9f22-0cabcabe2c30"
+    },
+    {
+     "name": "Undermine",
+     "qty": 1,
+     "scryfallId": "a23735a3-8ec8-48ae-8bd0-3b6b782690c8"
+    },
+    {
+     "name": "Vapor Snag",
+     "qty": 1,
+     "scryfallId": "84efd990-4cab-45c5-a84d-82a2e18f7555"
+    },
+    {
+     "name": "Icy Manipulator",
+     "qty": 1,
+     "scryfallId": "323df804-679f-4539-a1cf-5eeb56bcd95a"
+    },
+    {
+     "name": "Obelisk of Grixis",
+     "qty": 2,
+     "scryfallId": "c2b9d52d-6dd5-401e-99dd-a4a6e8ad552f"
+    },
+    {
+     "name": "Elder Mastery",
+     "qty": 1,
+     "scryfallId": "58cc3ec9-b4ad-4106-b5e9-66ee58e90150"
+    },
+    {
+     "name": "Crumbling Necropolis",
+     "qty": 2,
+     "scryfallId": "9255fd77-f2bc-4eb5-9ae3-a344c1dd75c7"
+    },
+    {
+     "name": "Island",
+     "qty": 7,
+     "scryfallId": "b92ec9f6-a56d-40c6-aee2-7d5e1524c985"
+    },
+    {
+     "name": "Mountain",
+     "qty": 5
+    },
+    {
+     "name": "Rupture Spire",
+     "qty": 1,
+     "scryfallId": "dc66a92a-bea4-4e5f-9ac7-b57e0cd87eeb"
+    },
+    {
+     "name": "Swamp",
+     "qty": 5,
+     "scryfallId": "f66094ef-059b-4511-aa6e-835906736de4"
+    },
+    {
+     "name": "Swamp",
+     "qty": 4,
+     "scryfallId": "f66094ef-059b-4511-aa6e-835906736de4"
+    },
+    {
+     "name": "Terramorphic Expanse",
+     "qty": 2,
+     "scryfallId": "80e9c309-5903-49ac-869f-9f3c7aa827fd"
+    }
+   ]
+  },
+  {
+   "id": "duel-tezzeret",
+   "name": "Tezzeret (Duel Decks: Elspeth vs. Tezzeret)",
+   "colors": "U",
+   "enabled": false,
+   "cards": [
+    {
+     "name": "Tezzeret the Seeker",
+     "qty": 1,
+     "scryfallId": "e5250db5-6dfc-46ef-a6f7-198a3e0594cc"
+    },
+    {
+     "name": "Arcbound Worker",
+     "qty": 1,
+     "scryfallId": "4e165505-7908-479f-9567-6fb2a06f9508"
+    },
+    {
+     "name": "Assembly-Worker",
+     "qty": 1,
+     "scryfallId": "f352a6a0-9eb8-4b8c-bedf-0eb75c29ca9e"
+    },
+    {
+     "name": "Clockwork Condor",
+     "qty": 1,
+     "scryfallId": "84f68c98-7260-43e0-aad4-f3523dff1d8f"
+    },
+    {
+     "name": "Clockwork Hydra",
+     "qty": 1,
+     "scryfallId": "c4a3bc8e-9f8e-4038-b026-9f8770ee6099"
+    },
+    {
+     "name": "Esperzoa",
+     "qty": 1,
+     "scryfallId": "5b074e20-4981-485b-b8d5-1d1e45100f56"
+    },
+    {
+     "name": "Faerie Mechanist",
+     "qty": 1,
+     "scryfallId": "3dc5a5af-6599-4a29-8c4e-1fdf7e920046"
+    },
+    {
+     "name": "Frogmite",
+     "qty": 1,
+     "scryfallId": "0665de15-bfd3-4b08-9712-dfcc7907607a"
+    },
+    {
+     "name": "Juggernaut",
+     "qty": 1,
+     "scryfallId": "939accf7-760a-4d2e-9de3-c5f48d395c3c"
+    },
+    {
+     "name": "Master of Etherium",
+     "qty": 1,
+     "scryfallId": "f21ff442-ad96-47ee-b65b-26557ea0ecbe"
+    },
+    {
+     "name": "Pentavus",
+     "qty": 1,
+     "scryfallId": "90450177-4ed6-41e6-9917-70a0720bb84c"
+    },
+    {
+     "name": "Qumulox",
+     "qty": 1,
+     "scryfallId": "862a9ade-57bd-4329-b10e-ad0295fd855e"
+    },
+    {
+     "name": "Razormane Masticore",
+     "qty": 1,
+     "scryfallId": "5e40c79e-3177-416f-b10e-036553d611d7"
+    },
+    {
+     "name": "Runed Servitor",
+     "qty": 2,
+     "scryfallId": "cef01485-3dce-4753-97d7-b1fa4e278810"
+    },
+    {
+     "name": "Serrated Biskelion",
+     "qty": 1,
+     "scryfallId": "cc2e3173-d2d5-4c6b-8156-0d78f8b1b5d1"
+    },
+    {
+     "name": "Silver Myr",
+     "qty": 1,
+     "scryfallId": "f66d582f-af86-4352-9995-78d8fb54e9df"
+    },
+    {
+     "name": "Steel Overseer",
+     "qty": 1,
+     "scryfallId": "292ac228-7a1e-4c21-b81e-204014c0f3b1"
+    },
+    {
+     "name": "Steel Wall",
+     "qty": 1,
+     "scryfallId": "bac8df83-12c2-4543-b264-4f2d007fbf58"
+    },
+    {
+     "name": "Synod Centurion",
+     "qty": 1,
+     "scryfallId": "6e2c0a63-5128-408a-bf95-2489b92817a9"
+    },
+    {
+     "name": "Trinket Mage",
+     "qty": 1,
+     "scryfallId": "fe522d2e-5f0a-40e3-98d2-b244226c2b03"
+    },
+    {
+     "name": "Triskelion",
+     "qty": 1,
+     "scryfallId": "bab371a3-9e0c-4d98-b445-d0f3f86717dc"
+    },
+    {
+     "name": "Argivian Restoration",
+     "qty": 1,
+     "scryfallId": "fd7d85bd-121b-4a82-a1b7-9becd5845159"
+    },
+    {
+     "name": "Thoughtcast",
+     "qty": 1,
+     "scryfallId": "f58d60b0-db5f-443e-8215-636f795d3c49"
+    },
+    {
+     "name": "Echoing Truth",
+     "qty": 1,
+     "scryfallId": "4a0ae1d3-69f7-4c95-bf31-c08c4b2565cb"
+    },
+    {
+     "name": "Foil",
+     "qty": 1,
+     "scryfallId": "f6869304-a130-4a46-92b0-0c8bfa633c5c"
+    },
+    {
+     "name": "Thirst for Knowledge",
+     "qty": 2,
+     "scryfallId": "6143015a-d1d0-4572-9c43-b91cc49a6c92"
+    },
+    {
+     "name": "Darksteel Citadel",
+     "qty": 1,
+     "scryfallId": "81fa276c-c735-44c6-920a-40eb7a05ec9b"
+    },
+    {
+     "name": "Seat of the Synod",
+     "qty": 1,
+     "scryfallId": "4d252d63-c1e8-4749-9264-47459c83ff2a"
+    },
+    {
+     "name": "Aether Spellbomb",
+     "qty": 1,
+     "scryfallId": "4aa399bf-c4c4-460a-a707-3f267581f257"
+    },
+    {
+     "name": "Contagion Clasp",
+     "qty": 1,
+     "scryfallId": "d134d21d-4a18-4fbe-a6c2-428e99a86466"
+    },
+    {
+     "name": "Elixir of Immortality",
+     "qty": 1,
+     "scryfallId": "c64e25a3-fcde-4d8f-a376-0c83470ba84f"
+    },
+    {
+     "name": "Energy Chamber",
+     "qty": 1,
+     "scryfallId": "f4e2f775-75dd-4c18-a378-b503b29a6388"
+    },
+    {
+     "name": "Everflowing Chalice",
+     "qty": 2,
+     "scryfallId": "f4cb8ada-49b6-4cc1-ba46-4b90896f7a8b"
+    },
+    {
+     "name": "Moonglove Extract",
+     "qty": 1,
+     "scryfallId": "11213ee6-37b5-4fb8-810f-b8f34c440ae3"
+    },
+    {
+     "name": "Trip Noose",
+     "qty": 1,
+     "scryfallId": "ac039d9a-d248-497f-ac84-16ccc568f283"
+    },
+    {
+     "name": "Island",
+     "qty": 5,
+     "scryfallId": "b92ec9f6-a56d-40c6-aee2-7d5e1524c985"
+    },
+    {
+     "name": "Island",
+     "qty": 5,
+     "scryfallId": "b92ec9f6-a56d-40c6-aee2-7d5e1524c985"
+    },
+    {
+     "name": "Island",
+     "qty": 5,
+     "scryfallId": "b92ec9f6-a56d-40c6-aee2-7d5e1524c985"
+    },
+    {
+     "name": "Island",
+     "qty": 5,
+     "scryfallId": "b92ec9f6-a56d-40c6-aee2-7d5e1524c985"
+    },
+    {
+     "name": "Mishra's Factory",
+     "qty": 1,
+     "scryfallId": "ade01a16-65f1-4b50-ab9a-98e9bbf9f57d"
+    },
+    {
+     "name": "Stalking Stones",
+     "qty": 1,
+     "scryfallId": "754c84c8-455d-4562-99b6-dd1c22fcb5bc"
+    }
+   ]
+  },
+  {
+   "id": "mono-black-vampires",
+   "name": "Mono-Black Vampires",
+   "colors": "B",
+   "enabled": false,
+   "cards": [
+    {
+     "name": "Arrogant Bloodlord",
+     "qty": 1,
+     "scryfallId": "5ed08a7f-6682-46a4-89df-b9b418df3f1a"
+    },
+    {
+     "name": "Barony Vampire",
+     "qty": 2,
+     "scryfallId": "88583170-7b0e-4c02-b270-4859ba05d82b"
+    },
+    {
+     "name": "Bloodlord of Vaasgoth",
+     "qty": 1,
+     "scryfallId": "125c5cff-d4e9-4655-9cc5-3ce21e577569"
+    },
+    {
+     "name": "Bloodrage Vampire",
+     "qty": 2,
+     "scryfallId": "a078e438-fcf9-4648-95dc-3d4037f9b561"
+    },
+    {
+     "name": "Bloodthrone Vampire",
+     "qty": 1,
+     "scryfallId": "48bf0233-1d2e-40cb-9a69-8eeeeb2959ca"
+    },
+    {
+     "name": "Captivating Vampire",
+     "qty": 1,
+     "scryfallId": "f99b0735-cc3c-48dc-a7ad-b7d9eea45e54"
+    },
+    {
+     "name": "Child of Night",
+     "qty": 3,
+     "scryfallId": "ef351dcb-64c0-413a-81d3-38e7cd4a8f78"
+    },
+    {
+     "name": "Corrupt",
+     "qty": 1,
+     "scryfallId": "9938180e-31dc-45a1-a39a-dbaf12ad429b"
+    },
+    {
+     "name": "Dead Weight",
+     "qty": 1,
+     "scryfallId": "7933987e-7b8c-4d5a-804a-708d6bb6d231"
+    },
+    {
+     "name": "Diabolic Tutor",
+     "qty": 1,
+     "scryfallId": "98724907-0469-4016-87ff-02cbce8008fa"
+    },
+    {
+     "name": "Doom Blade",
+     "qty": 3,
+     "scryfallId": "685a74bb-f158-4d0e-b840-222ecbf107d4"
+    },
+    {
+     "name": "Feast of Blood",
+     "qty": 3,
+     "scryfallId": "1a7dd5e2-b2a5-46ab-a67c-499451706505"
+    },
+    {
+     "name": "Gatekeeper of Malakir",
+     "qty": 4,
+     "scryfallId": "71db3698-a45c-4eaf-87e6-30502c0c10f4"
+    },
+    {
+     "name": "Guul Draz Vampire",
+     "qty": 1,
+     "scryfallId": "f3c92575-1c97-48bf-801b-22f34040cf9a"
+    },
+    {
+     "name": "Liliana Vess",
+     "qty": 1,
+     "scryfallId": "8a15e31c-b208-4a52-b450-c058a75da9f7"
+    },
+    {
+     "name": "Nantuko Shade",
+     "qty": 1,
+     "scryfallId": "bd01bab0-3241-4ebb-a378-f88cbdf16dc3"
+    },
+    {
+     "name": "Nirkana Cutthroat",
+     "qty": 1,
+     "scryfallId": "341f4ea1-8101-4e2e-b824-4b0e88ea71f1"
+    },
+    {
+     "name": "Pulse Tracker",
+     "qty": 3,
+     "scryfallId": "4604a63c-ebe0-420f-968e-3ffc7641ce22"
+    },
+    {
+     "name": "Quest for the Gravelord",
+     "qty": 1,
+     "scryfallId": "821b3d28-fe57-4d6a-a5d2-cc7cc44973d9"
+    },
+    {
+     "name": "Rise from the Grave",
+     "qty": 1,
+     "scryfallId": "cb9dd0d9-8e35-4a8c-af6f-83c7d2a3ea7d"
+    },
+    {
+     "name": "Royal Assassin",
+     "qty": 1,
+     "scryfallId": "c0094664-9f03-414b-a890-6f535a1927ad"
+    },
+    {
+     "name": "Sengir Vampire",
+     "qty": 1,
+     "scryfallId": "e0da3971-0145-4975-8bb1-8c2898d10ae7"
+    },
+    {
+     "name": "Sorin Markov",
+     "qty": 1,
+     "scryfallId": "29606aca-f23f-4dfe-b685-2065193109c8"
+    },
+    {
+     "name": "Swamp",
+     "qty": 15,
+     "scryfallId": "f66094ef-059b-4511-aa6e-835906736de4"
+    },
+    {
+     "name": "Swamp",
+     "qty": 1,
+     "scryfallId": "f66094ef-059b-4511-aa6e-835906736de4"
+    },
+    {
+     "name": "Unholy Strength",
+     "qty": 2,
+     "scryfallId": "521652cf-96f7-46a6-9b25-3e988b605a10"
+    },
+    {
+     "name": "Urge to Feed",
+     "qty": 2,
+     "scryfallId": "b388d4d9-62b6-4174-897e-f933a4badcf9"
+    },
+    {
+     "name": "Vampire Hexmage",
+     "qty": 1,
+     "scryfallId": "93d2c4d1-6205-404a-b03d-995b90a3a33a"
+    },
+    {
+     "name": "Vampire Nighthawk",
+     "qty": 1,
+     "scryfallId": "9ba96d96-8d9e-47c8-ab39-17479564aadf"
+    },
+    {
+     "name": "Vampire Nighthawk",
+     "qty": 1,
+     "scryfallId": "9ba96d96-8d9e-47c8-ab39-17479564aadf"
+    },
+    {
+     "name": "Vampire Outcasts",
+     "qty": 1,
+     "scryfallId": "1286132d-1697-44da-ab97-387735265c01"
+    },
+    {
+     "name": "Viscera Seer",
+     "qty": 1,
+     "scryfallId": "6179f847-e334-4f7f-9a4e-0013942a394f"
+    }
+   ]
+  },
+  {
+   "id": "mono-green",
+   "name": "Mono-Green Elves",
+   "colors": "G",
+   "enabled": false,
+   "cards": [
+    {
+     "name": "Arbor Elf",
+     "qty": 1,
+     "scryfallId": "6d32a4ed-6b43-4473-91ec-08cd5414f2f0"
+    },
+    {
+     "name": "Birds of Paradise",
+     "qty": 1,
+     "scryfallId": "31c9d029-c568-4728-bf74-9d02b6772f48"
+    },
+    {
+     "name": "Dungrove Elder",
+     "qty": 1,
+     "scryfallId": "528fc1b2-62c9-4d83-bb43-58a59713a62b"
+    },
+    {
+     "name": "Elvish Archdruid",
+     "qty": 1,
+     "scryfallId": "fcb80b4c-35a1-461b-8bad-2679b1dd2e05"
+    },
+    {
+     "name": "Elvish Mystic",
+     "qty": 2,
+     "scryfallId": "4b8a8685-6f30-4fa1-959a-75ffb8cd7fb0"
+    },
+    {
+     "name": "Elvish Visionary",
+     "qty": 1,
+     "scryfallId": "65ea2998-ed91-43b8-bd81-b01a6c24a5b0"
+    },
+    {
+     "name": "Forest",
+     "qty": 4,
+     "scryfallId": "d232fcc2-12f6-401a-b1aa-ddff11cb9378"
+    },
+    {
+     "name": "Forest",
+     "qty": 1,
+     "scryfallId": "d232fcc2-12f6-401a-b1aa-ddff11cb9378"
+    },
+    {
+     "name": "Forest",
+     "qty": 3,
+     "scryfallId": "d232fcc2-12f6-401a-b1aa-ddff11cb9378"
+    },
+    {
+     "name": "Forest",
+     "qty": 7,
+     "scryfallId": "d232fcc2-12f6-401a-b1aa-ddff11cb9378"
+    },
+    {
+     "name": "Forest",
+     "qty": 1,
+     "scryfallId": "d232fcc2-12f6-401a-b1aa-ddff11cb9378"
+    },
+    {
+     "name": "Frontier Guide",
+     "qty": 1,
+     "scryfallId": "b99a418a-2386-49b9-b48d-67a52448e65c"
+    },
+    {
+     "name": "Garruk Wildspeaker",
+     "qty": 1,
+     "scryfallId": "799315b8-19ab-474e-bbe2-f928d4969daf"
+    },
+    {
+     "name": "Garruk's Packleader",
+     "qty": 1,
+     "scryfallId": "0975d711-aebe-4e31-8e27-19368ec9873c"
+    },
+    {
+     "name": "Giant Growth",
+     "qty": 3,
+     "scryfallId": "7b1f6503-e4b2-4085-92cd-e9c522b4b10d"
+    },
+    {
+     "name": "Giant Growth",
+     "qty": 1,
+     "scryfallId": "7b1f6503-e4b2-4085-92cd-e9c522b4b10d"
+    },
+    {
+     "name": "Gladecover Scout",
+     "qty": 1,
+     "scryfallId": "26710d5c-01d1-498b-9f54-521dfd195843"
+    },
+    {
+     "name": "Greenweaver Druid",
+     "qty": 1,
+     "scryfallId": "747099f7-ce5b-4366-a8a4-f3d80100f66e"
+    },
+    {
+     "name": "Jaddi Lifestrider",
+     "qty": 3,
+     "scryfallId": "22144b6f-e8a8-4fcb-ac2b-83693481ffba"
+    },
+    {
+     "name": "Joraga Treespeaker",
+     "qty": 2,
+     "scryfallId": "1132218d-56cd-441e-9006-df3c50344491"
+    },
+    {
+     "name": "Joraga Warcaller",
+     "qty": 1,
+     "scryfallId": "650200df-4408-4d2c-97b0-ef4cd744196c"
+    },
+    {
+     "name": "Khalni Hydra",
+     "qty": 1,
+     "scryfallId": "7d27a00e-4402-4410-bab7-ccb34a0de72f"
+    },
+    {
+     "name": "Leyline of Vitality",
+     "qty": 1,
+     "scryfallId": "f5318113-9dfb-492c-9151-de90951d881e"
+    },
+    {
+     "name": "Llanowar Elves",
+     "qty": 1,
+     "scryfallId": "5368ce20-0970-4630-8c46-439db2231a39"
+    },
+    {
+     "name": "Llanowar Elves",
+     "qty": 2,
+     "scryfallId": "5368ce20-0970-4630-8c46-439db2231a39"
+    },
+    {
+     "name": "Llanowar Elves",
+     "qty": 1,
+     "scryfallId": "5368ce20-0970-4630-8c46-439db2231a39"
+    },
+    {
+     "name": "Nissa Revane",
+     "qty": 1,
+     "scryfallId": "1b4c26ab-0f7b-4163-b9e4-a415b91352a6"
+    },
+    {
+     "name": "Nissa's Chosen",
+     "qty": 3,
+     "scryfallId": "a740584f-2ec2-46a9-9344-eac220759e85"
+    },
+    {
+     "name": "Oakenform",
+     "qty": 1,
+     "scryfallId": "42df372a-af2b-464a-b54c-039132f70d00"
+    },
+    {
+     "name": "Reclaim",
+     "qty": 1,
+     "scryfallId": "78f67503-2f0f-43bf-9c4f-a254cc6c501a"
+    },
+    {
+     "name": "Reclamation Sage",
+     "qty": 1,
+     "scryfallId": "47227cfa-4cef-4874-b331-d2f628f29dae"
+    },
+    {
+     "name": "River Boa",
+     "qty": 1,
+     "scryfallId": "4a81be06-b685-461b-80a8-2f23139106e7"
+    },
+    {
+     "name": "Shaman of Spring",
+     "qty": 2,
+     "scryfallId": "8e974df6-d78a-43ea-ada5-17c53fcca97b"
+    },
+    {
+     "name": "Stomper Cub",
+     "qty": 1,
+     "scryfallId": "89be64a8-dd78-48c3-bb47-4f2a5ad9ec10"
+    },
+    {
+     "name": "Summit Apes",
+     "qty": 1,
+     "scryfallId": "367e7821-44f1-4064-a9a3-d9852c7c235c"
+    },
+    {
+     "name": "Sylvan Ranger",
+     "qty": 1,
+     "scryfallId": "5f73ea30-c6d2-4224-ae54-f6b89e006cf4"
+    },
+    {
+     "name": "Titanic Growth",
+     "qty": 1,
+     "scryfallId": "db3c8982-e1c2-48be-8094-683d00c2e52b"
+    },
+    {
+     "name": "Untamed Might",
+     "qty": 1,
+     "scryfallId": "17979f0e-bd39-449f-b4ed-9156c229223b"
+    },
+    {
+     "name": "Viridian Emissary",
+     "qty": 1,
+     "scryfallId": "129fa334-f561-4fbd-9f51-2fa044b674e1"
+    },
+    {
+     "name": "Wurm's Tooth",
+     "qty": 1,
+     "scryfallId": "0dd67d9b-ba45-4f81-9654-a1fb8258c1fd"
+    },
+    {
+     "name": "Yavimaya Wurm",
+     "qty": 1,
+     "scryfallId": "4516b135-3691-4be5-ab73-91fbdc6b24b6"
+    }
+   ]
+  },
+  {
+   "id": "mono-white-knights",
+   "name": "Mono-White Knights",
+   "colors": "W",
+   "enabled": false,
+   "cards": [
+    {
+     "name": "Accorder Paladin",
+     "qty": 4,
+     "scryfallId": "df0a4370-729d-40e7-b68b-21902648492d"
+    },
+    {
+     "name": "Cloud Crusader",
+     "qty": 4,
+     "scryfallId": "83ce09da-6c1d-46ac-870e-ff58ceaba116"
+    },
+    {
+     "name": "Day of Judgment",
+     "qty": 2,
+     "scryfallId": "3b3307b6-e597-4f2c-8ad8-f8602e0ac461"
+    },
+    {
+     "name": "Door of Destinies",
+     "qty": 2,
+     "scryfallId": "68a6bf1a-7152-496f-a4c7-e720ef4294d8"
+    },
+    {
+     "name": "Fiendslayer Paladin",
+     "qty": 2,
+     "scryfallId": "5cfb0f4a-e273-4ffb-91cd-dd1a7b6f6a8f"
+    },
+    {
+     "name": "Gideon Jura",
+     "qty": 2,
+     "scryfallId": "1c58b63c-e3e5-4575-849c-9a6a00821286"
+    },
+    {
+     "name": "Gideon's Phalanx",
+     "qty": 2,
+     "scryfallId": "30142729-de9a-4a0b-b060-8f68e1ef234d"
+    },
+    {
+     "name": "Honor of the Pure",
+     "qty": 4,
+     "scryfallId": "3831cb3b-0983-403b-9e0a-4720222817c4"
+    },
+    {
+     "name": "Kinsbaile Cavalier",
+     "qty": 3,
+     "scryfallId": "bcda21e6-f423-4dd9-a4a3-bacfa83612d0"
+    },
+    {
+     "name": "Kinsbaile Cavalier",
+     "qty": 1,
+     "scryfallId": "bcda21e6-f423-4dd9-a4a3-bacfa83612d0"
+    },
+    {
+     "name": "Knight Exemplar",
+     "qty": 3,
+     "scryfallId": "129e61c0-3ea1-49c5-bed4-9f6db17f7847"
+    },
+    {
+     "name": "Knight Exemplar",
+     "qty": 1,
+     "scryfallId": "129e61c0-3ea1-49c5-bed4-9f6db17f7847"
+    },
+    {
+     "name": "Knightly Valor",
+     "qty": 1,
+     "scryfallId": "122d821f-c8dd-4a3c-a6d7-b42fe5491f02"
+    },
+    {
+     "name": "Leonin Skyhunter",
+     "qty": 4,
+     "scryfallId": "15d6476c-1944-48e8-9af6-6db78edd58e5"
+    },
+    {
+     "name": "Obelisk of Urd",
+     "qty": 1,
+     "scryfallId": "ed7865a7-8fe2-4b5d-a625-91585d1b7d4a"
+    },
+    {
+     "name": "Plains",
+     "qty": 5,
+     "scryfallId": "ee86ac2f-f398-4422-8721-8ac859fbf5bc"
+    },
+    {
+     "name": "Plains",
+     "qty": 2,
+     "scryfallId": "ee86ac2f-f398-4422-8721-8ac859fbf5bc"
+    },
+    {
+     "name": "Plains",
+     "qty": 1,
+     "scryfallId": "ee86ac2f-f398-4422-8721-8ac859fbf5bc"
+    },
+    {
+     "name": "Plains",
+     "qty": 1,
+     "scryfallId": "ee86ac2f-f398-4422-8721-8ac859fbf5bc"
+    },
+    {
+     "name": "Plains",
+     "qty": 8,
+     "scryfallId": "ee86ac2f-f398-4422-8721-8ac859fbf5bc"
+    },
+    {
+     "name": "Plains",
+     "qty": 4,
+     "scryfallId": "ee86ac2f-f398-4422-8721-8ac859fbf5bc"
+    },
+    {
+     "name": "Student of Warfare",
+     "qty": 4,
+     "scryfallId": "9f4df9be-324b-458a-9379-ab4aa437a6d2"
+    }
+   ]
+  },
+  {
+   "id": "red-black",
+   "name": "Red-Black",
+   "colors": "BR",
+   "enabled": false,
+   "cards": [
+    {
+     "name": "Baneful Omen",
+     "qty": 1,
+     "scryfallId": "2bff6e03-b6af-4f54-b365-9a6db2dbb595"
+    },
+    {
+     "name": "Black Knight",
+     "qty": 2,
+     "scryfallId": "0c198d94-248c-4f81-b8d5-e1b5a0623ee7"
+    },
+    {
+     "name": "Blind Zealot",
+     "qty": 2,
+     "scryfallId": "9bd04df1-5131-455d-b497-fcce4f9af552"
+    },
+    {
+     "name": "Brink of Disaster",
+     "qty": 2,
+     "scryfallId": "dbab78cd-a899-4c5d-86b3-0666adadba87"
+    },
+    {
+     "name": "Chandra's Outrage",
+     "qty": 3,
+     "scryfallId": "9a5111b5-4911-47f9-bea7-18c4550e167d"
+    },
+    {
+     "name": "Chandra's Outrage",
+     "qty": 1,
+     "scryfallId": "9a5111b5-4911-47f9-bea7-18c4550e167d"
+    },
+    {
+     "name": "Chaos Imps",
+     "qty": 1,
+     "scryfallId": "c70a702a-c9be-4bee-9087-22b5905f783a"
+    },
+    {
+     "name": "Corpse Lunge",
+     "qty": 1,
+     "scryfallId": "2a74b987-527a-4560-a018-19d6bdf7e8b7"
+    },
+    {
+     "name": "Corrupted Zendikon",
+     "qty": 1,
+     "scryfallId": "0ce7d93d-3998-4486-b277-e4f91f6e3feb"
+    },
+    {
+     "name": "Cower in Fear",
+     "qty": 1,
+     "scryfallId": "bf2d53b8-7847-4b94-9711-eca29facccba"
+    },
+    {
+     "name": "Crypt Incursion",
+     "qty": 1,
+     "scryfallId": "c3b71cc5-0a81-4cab-bae3-49335c04aaaa"
+    },
+    {
+     "name": "Curse of Death's Hold",
+     "qty": 1,
+     "scryfallId": "1774d0a8-1cd3-4582-ace0-1caff92af0e7"
+    },
+    {
+     "name": "Curse of the Nightly Hunt",
+     "qty": 1,
+     "scryfallId": "49cbfcf2-462e-4bbf-a529-a70816eb1436"
+    },
+    {
+     "name": "Disentomb",
+     "qty": 4,
+     "scryfallId": "ca10a691-a209-44a3-9925-8638a3c4e1d1"
+    },
+    {
+     "name": "Falkenrath Marauders",
+     "qty": 1,
+     "scryfallId": "b9c09887-6d2b-48b4-a483-16b8a45babd0"
+    },
+    {
+     "name": "Fire Servant",
+     "qty": 1,
+     "scryfallId": "f3af0acc-258e-4979-bab7-7792006ec7bc"
+    },
+    {
+     "name": "Giant Scorpion",
+     "qty": 2,
+     "scryfallId": "4097d5dc-46d3-4054-818f-a4ad8d7effe2"
+    },
+    {
+     "name": "Havoc Festival",
+     "qty": 1,
+     "scryfallId": "04560623-c768-4273-a40d-7e3f39e832cf"
+    },
+    {
+     "name": "Infectious Horror",
+     "qty": 1,
+     "scryfallId": "bb460855-f09d-4460-9d3f-1bfcc7f3e626"
+    },
+    {
+     "name": "Lord of Shatterskull Pass",
+     "qty": 1,
+     "scryfallId": "b2159a7d-e37a-4c43-a7b9-1e7179a7e43b"
+    },
+    {
+     "name": "Marshmist Titan",
+     "qty": 1,
+     "scryfallId": "093d2e4c-f2c4-4d4e-a1b7-200327ce23b0"
+    },
+    {
+     "name": "Mountain",
+     "qty": 2
+    },
+    {
+     "name": "Mountain",
+     "qty": 1
+    },
+    {
+     "name": "Mountain",
+     "qty": 2
+    },
+    {
+     "name": "Mountain",
+     "qty": 1
+    },
+    {
+     "name": "Mountain",
+     "qty": 1
+    },
+    {
+     "name": "Mountain",
+     "qty": 1
+    },
+    {
+     "name": "Mountain",
+     "qty": 1
+    },
+    {
+     "name": "Pyroclasm",
+     "qty": 1,
+     "scryfallId": "ea518d8f-568e-4f4a-b729-fdf4c770b9d0"
+    },
+    {
+     "name": "Rakdos, Lord of Riots",
+     "qty": 1,
+     "scryfallId": "04f3db71-802f-488c-b40d-ac90df2d660a"
+    },
+    {
+     "name": "Reassembling Skeleton",
+     "qty": 1,
+     "scryfallId": "a2ec6120-2de0-4166-be85-2d773fa7ebbb"
+    },
+    {
+     "name": "Reverberate",
+     "qty": 1,
+     "scryfallId": "dd435013-0ab9-42f4-985c-66ea2b3760e9"
+    },
+    {
+     "name": "Searing Blaze",
+     "qty": 2,
+     "scryfallId": "301f13dd-39b8-4a93-9c05-3dc4fa1f1c75"
+    },
+    {
+     "name": "Spiteful Shadows",
+     "qty": 1,
+     "scryfallId": "ea0a94fe-11d6-48a7-9195-2cb5eff4b962"
+    },
+    {
+     "name": "Swamp",
+     "qty": 1,
+     "scryfallId": "f66094ef-059b-4511-aa6e-835906736de4"
+    },
+    {
+     "name": "Swamp",
+     "qty": 1,
+     "scryfallId": "f66094ef-059b-4511-aa6e-835906736de4"
+    },
+    {
+     "name": "Swamp",
+     "qty": 1,
+     "scryfallId": "f66094ef-059b-4511-aa6e-835906736de4"
+    },
+    {
+     "name": "Swamp",
+     "qty": 2,
+     "scryfallId": "f66094ef-059b-4511-aa6e-835906736de4"
+    },
+    {
+     "name": "Swamp",
+     "qty": 1,
+     "scryfallId": "f66094ef-059b-4511-aa6e-835906736de4"
+    },
+    {
+     "name": "Swamp",
+     "qty": 1,
+     "scryfallId": "f66094ef-059b-4511-aa6e-835906736de4"
+    },
+    {
+     "name": "Swamp",
+     "qty": 1,
+     "scryfallId": "f66094ef-059b-4511-aa6e-835906736de4"
+    },
+    {
+     "name": "Swamp",
+     "qty": 1,
+     "scryfallId": "f66094ef-059b-4511-aa6e-835906736de4"
+    },
+    {
+     "name": "Swamp",
+     "qty": 1,
+     "scryfallId": "f66094ef-059b-4511-aa6e-835906736de4"
+    },
+    {
+     "name": "Undying Evil",
+     "qty": 1,
+     "scryfallId": "325f2243-54fd-484b-a742-166cea7ec179"
+    },
+    {
+     "name": "Vampire Nighthawk",
+     "qty": 1,
+     "scryfallId": "9ba96d96-8d9e-47c8-ab39-17479564aadf"
+    },
+    {
+     "name": "Vile Rebirth",
+     "qty": 1,
+     "scryfallId": "965b5a48-d0ff-47ce-b44e-a1611fab1876"
+    },
+    {
+     "name": "Wild Evocation",
+     "qty": 1,
+     "scryfallId": "b39aea56-5c56-4241-81c9-928c3253d7c9"
+    }
+   ]
+  }
+ ]
+}

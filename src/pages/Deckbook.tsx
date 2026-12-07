@@ -5,7 +5,9 @@ import { ExternalLink, Layers } from 'lucide-react'
 // Deliberately a different path from this /deckbook route, so a direct load or
 // refresh lands on this page rather than the static app index. Card images load
 // from Scryfall's CDN, so the copy here is one ~800KB file.
-const APP_URL = `${import.meta.env.BASE_URL}deckbook-app/index.html`
+declare const __BUILD_ID__: string
+// ?v= changes on every deploy, so the browser fetches the new Mana Vault instead of a cached copy.
+const APP_URL = `${import.meta.env.BASE_URL}deckbook-app/index.html?v=${__BUILD_ID__}`
 
 export default function Deckbook() {
   return (
@@ -16,9 +18,9 @@ export default function Deckbook() {
             <Layers size={28} />
           </div>
           <div>
-            <h1 className="text-3xl font-bold text-gray-900 dark:text-white">Commander Deckbook</h1>
+            <h1 className="text-3xl font-bold text-gray-900 dark:text-white">Mana Vault</h1>
             <p className="text-gray-500 dark:text-gray-400">
-              My Magic: The Gathering Commander decks and card collection: builds at every budget, a deck builder, side-by-side compares, swap lists, and every card I own.
+              My Magic: The Gathering decks and card collection.
             </p>
           </div>
         </div>
@@ -35,7 +37,7 @@ export default function Deckbook() {
       <div className="rounded-2xl border border-gray-200 dark:border-gray-700 overflow-hidden shadow-sm bg-gray-900">
         <iframe
           src={APP_URL}
-          title="Commander Deckbook"
+          title="Mana Vault"
           className="w-full h-[82vh] block border-0"
           loading="lazy"
         />

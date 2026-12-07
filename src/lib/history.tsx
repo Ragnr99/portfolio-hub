@@ -55,19 +55,15 @@ export function NavStackProvider({ children }: { children: React.ReactNode }) {
   }, [location])
 
   const go = useCallback((to: string) => {
+    // Plain navigate, never rewind by a guessed count. Embedded apps (/deckbook,
+    // /daybreak, /battler iframes) add hidden history entries through
+    // location.hash, so a rewind count based on the trail lands on the wrong
+    // entry and the click appears to do nothing. The trail still collapses loops
+    // in the effect above, so Back-button labels stay correct.
+    const strip = (p: string) => p.replace(/\/+(?=$|[?#])/g, '') || '/'
     const cur = ref.current
-    const last = cur.length - 1
-
-    // Matched on the FULL url, query included. Matching on pathname alone broke
-    // "How do I breed X?": /palworld/breeder?target=99 looked like the
-    // /palworld/breeder?target=5 already behind you, so it counted as "already
-    // here" and the navigation was dropped, leaving the previous Pal loaded.
-    // Trail collapsing below still ignores the query, so flipping ?target= on
-    // the page you're already on doesn't stack up history.
-    if (cur[last] === to) return                  // genuinely already here
-    const idx = cur.indexOf(to)
-    if (idx >= 0 && idx < last) navigate(idx - last)  // loop: rewind, cutting the middle
-    else navigate(to)
+    if (cur.length && strip(cur[cur.length - 1]) === strip(to)) return // already here
+    navigate(to)
   }, [navigate])
 
   const previous = trail.length > 1 ? trail[trail.length - 2] : null

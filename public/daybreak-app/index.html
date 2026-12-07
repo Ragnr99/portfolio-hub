@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daybreak</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- STATIC TOP BAR: persists across every view -->
+    <header class="top-bar">
+        <div class="top-left">
+            <div class="brand" id="brand" title="All stories">Daybreak</div>
+            <div class="top-date" id="top-date"></div>
+            <div class="top-date" id="top-clock"></div>
+        </div>
+        <div class="top-right">
+            <input type="text" id="search" class="search" placeholder="Filter headlines…" autocomplete="off">
+            <button id="home-btn" class="ghost-btn">Home</button>
+            <button id="hot-btn" class="ghost-btn">Hot</button>
+            <button id="saved-btn" class="ghost-btn">Saved</button>
+            <button id="across-btn" class="ghost-btn">Read Across</button>
+            <button id="blindspot-btn" class="ghost-btn">Blindspots</button>
+            <button id="diet-btn" class="ghost-btn">Balance</button>
+            <button id="markets-btn" class="ghost-btn">Markets</button>
+            <button id="refresh-btn" class="ghost-btn">Refresh</button>
+            <button id="theme-btn" class="ghost-btn" title="Switch to dark mode">&#9728;</button>
+        </div>
+    </header>
+
+    <main class="views">
+    <!-- LIST VIEW -->
+    <section id="list-view" class="view active">
+        <div class="filter-bar">
+            <div class="lean-filters" id="lean-filters">
+                <button class="lean-chip" data-bias="left"><span class="bias-dot" style="background:var(--bias-left)"></span>Left</button>
+                <button class="lean-chip" data-bias="lean-left"><span class="bias-dot" style="background:var(--bias-lean-left)"></span>Lean Left</button>
+                <button class="lean-chip" data-bias="center"><span class="bias-dot" style="background:var(--bias-center)"></span>Center</button>
+                <button class="lean-chip" data-bias="lean-right"><span class="bias-dot" style="background:var(--bias-lean-right)"></span>Lean Right</button>
+                <button class="lean-chip" data-bias="right"><span class="bias-dot" style="background:var(--bias-right)"></span>Right</button>
+            </div>
+            <select id="range-filter" class="filter-select">
+                <option value="today">Today</option>
+                <option value="week" selected>Past week</option>
+                <option value="month">Past month</option>
+                <option value="all">Everything</option>
+            </select>
+            <select id="cat-filter" class="filter-select"><option value="">All topics</option></select>
+            <select id="src-filter" class="filter-select"><option value="">All sources</option></select>
+            <button id="reset-filters" class="ghost-btn">Reset</button>
+        </div>
+        <div class="balance-meter" id="balance-meter"></div>
+        <div class="list-status" id="list-status">Loading today's news…</div>
+        <div class="article-list" id="article-list"></div>
+    </section>
+
+    <!-- READER VIEW -->
+    <section id="reader-view" class="view">
+        <header class="reader-bar">
+            <button id="back-btn" class="ghost-btn">← All stories</button>
+            <div class="reader-actions">
+                <button id="reader-save" class="ghost-btn">☆ Save</button>
+                <button id="open-original" class="ghost-btn">Open original ↗</button>
+            </div>
+        </header>
+        <article class="reader">
+            <div class="reader-meta" id="reader-meta"></div>
+            <h1 class="reader-title" id="reader-title"></h1>
+            <div class="reader-body" id="reader-body"></div>
+        </article>
+    </section>
+
+    <!-- MARKETS VIEW -->
+    <section id="markets-view" class="view">
+        <header class="reader-bar">
+            <div class="reader-actions">
+                <span class="symbol-wrap">
+                    <input type="text" id="symbol-input" class="search" placeholder="Search any stock, fund, or index…" autocomplete="off">
+                    <div id="symbol-suggest" class="symbol-suggest"></div>
+                </span>
+                <button id="markets-refresh" class="ghost-btn">Refresh</button>
+            </div>
+        </header>
+        <div class="markets">
+            <!-- tabs + filters stay pinned while the list scrolls under them -->
+            <div class="mkt-sticky">
+                <div class="diet-eyebrow" id="markets-eyebrow">Markets · delayed quotes</div>
+                <div class="mkt-tabs">
+                    <button class="mkt-tab" data-tab="health">Market Health</button>
+                    <button class="mkt-tab" data-tab="map">Map</button>
+                    <button class="mkt-tab" data-tab="all">All Stocks</button>
+                    <button class="mkt-tab" data-tab="movers">Movers</button>
+                    <button class="mkt-tab" data-tab="fav">★ Favorites</button>
+                    <span class="mkt-ranges" id="mkt-ranges">
+                        <button class="chart-range mkt-range" data-mrange="1D">Day</button>
+                        <button class="chart-range mkt-range" data-mrange="1W">Week</button>
+                        <button class="chart-range mkt-range" data-mrange="1M">Month</button>
+                        <button class="chart-range mkt-range" data-mrange="1Y">Year</button>
+                    </span>
+                </div>
+                <div class="mkt-filters" id="mkt-filters">
+                    <select id="mkt-sector" class="filter-select"><option value="">All sectors</option></select>
+                    <select id="mkt-direction" class="filter-select">
+                        <option value="">Gainers + losers</option>
+                        <option value="up">Gainers only</option>
+                        <option value="down">Losers only</option>
+                    </select>
+                    <select id="mkt-sort" class="filter-select">
+                        <option value="cap">Biggest market share</option>
+                        <option value="gain">Biggest gains first</option>
+                        <option value="loss">Biggest losses first</option>
+                        <option value="az">A to Z</option>
+                        <option value="price">Highest price</option>
+                    </select>
+                    <span class="mkt-count" id="mkt-count"></span>
+                </div>
+            </div>
+            <div id="market-pinned"></div>
+            <div id="markets-body"></div>
+            <div class="diet-note" id="markets-note"></div>
+        </div>
+    </section>
+
+    <!-- HOT / UNREAD BIG STORIES VIEW -->
+    <section id="hot-view" class="view">
+        <div class="blindspots">
+            <div class="diet-eyebrow">Hot right now · last 3 days</div>
+            <h1 class="diet-headline">Big stories you haven't read yet</h1>
+            <p class="blindspot-intro">The stories the most sources are covering right now, minus
+                everything you've already opened. Read a story from any source and it clears here.</p>
+            <div class="hot-progress" id="hot-progress"></div>
+            <div id="hot-body"></div>
+            <div class="diet-note">Ranked on-device by how many sources cover each story — no AI, no cloud.
+                Your read history never leaves your PC.</div>
+        </div>
+    </section>
+
+    <!-- SAVED / READ-LATER VIEW -->
+    <section id="saved-view" class="view">
+        <div class="list-status">Saved to read later</div>
+        <div class="article-list" id="saved-body"></div>
+    </section>
+
+    <!-- SINGLE-STORY COVERAGE VIEW -->
+    <section id="story-view" class="view">
+        <div class="across">
+            <div class="diet-eyebrow">Full coverage · every side</div>
+            <div id="story-body"></div>
+            <div class="diet-note">Same story, grouped by where each source sits on the spectrum.</div>
+        </div>
+    </section>
+
+    <!-- READ ACROSS VIEW -->
+    <section id="across-view" class="view">
+        <div class="across">
+            <div class="diet-eyebrow">Read Across · today</div>
+            <h1 class="diet-headline">The same story, from every side</h1>
+            <p class="blindspot-intro">Stories being covered across the spectrum. Read the left, center,
+                and right take on the same event, side by side — click any source to open it.</p>
+            <div id="across-body"></div>
+            <div class="diet-note">Grouped on-device by headline similarity — no AI, no cloud.</div>
+        </div>
+    </section>
+
+    <!-- BLINDSPOT VIEW -->
+    <section id="blindspot-view" class="view">
+        <div class="blindspots">
+            <div class="diet-eyebrow">Blindspots · today</div>
+            <h1 class="diet-headline">Stories one side isn't telling you</h1>
+            <p class="blindspot-intro">Groups of articles about the same story, where one side of the
+                spectrum is covering it and the other is ignoring it. Click any story to read it.</p>
+            <div id="blindspot-body"></div>
+            <div class="diet-note">Detected on-device by grouping similar headlines - no AI, no cloud.
+                Blindspots are sparser on days dominated by one big story, and grow with more sources.</div>
+        </div>
+    </section>
+
+    <!-- DIET VIEW -->
+    <section id="diet-view" class="view">
+        <div class="diet">
+            <div class="diet-eyebrow">Your Balance · this week</div>
+            <div class="diet-score" id="diet-score"></div>
+            <h1 class="diet-headline" id="diet-headline"></h1>
+            <div class="balance-meter diet-meter" id="diet-meter"></div>
+            <div class="diet-stats" id="diet-stats"></div>
+            <div class="diet-activity" id="diet-activity"></div>
+            <div class="diet-breakdown" id="diet-breakdown"></div>
+            <div class="diet-nudge" id="diet-nudge"></div>
+            <div class="diet-suggest" id="diet-suggest"></div>
+            <div class="diet-note">Tracked locally on your machine. Your reading habits never leave your PC.</div>
+        </div>
+    </section>
+    </main>
+
+    <!-- FIRST-RUN WELCOME -->
+    <div id="welcome" class="welcome-overlay" hidden>
+        <div class="welcome-card">
+            <div class="welcome-brand">Daybreak</div>
+            <h2 class="welcome-title">Read the whole story,<br>from every side.</h2>
+            <ul class="welcome-points">
+                <li><span class="welcome-dots"><span class="bias-dot" style="background:var(--bias-left)"></span><span class="bias-dot" style="background:var(--bias-center)"></span><span class="bias-dot" style="background:var(--bias-right)"></span></span>
+                    <span><strong>Color is lean.</strong> Every story is marked by its source's political lean, deep blue to deep red. The bar up top shows the mix you're looking at.</span></li>
+                <li><span class="welcome-ico">🔥</span>
+                    <span><strong>Hot</strong> is the big stories you haven't read yet. Read one from any source and it clears.</span></li>
+                <li><span class="welcome-ico">📊</span>
+                    <span><strong>Balance</strong> scores how balanced your reading actually is, week by week.</span></li>
+                <li><span class="welcome-ico">🔒</span>
+                    <span><strong>Private by design.</strong> No account, no tracking. Everything stays on this device.</span></li>
+            </ul>
+            <button id="welcome-btn" class="welcome-btn">Start reading</button>
+        </div>
+    </div>
+
+    <script src="config.js"></script>
+    <script src="web-api.js"></script>
+    <script src="core.js"></script>
+    <script src="articles.js"></script>
+    <script src="insights.js"></script>
+    <script src="markets.js"></script>
+    <script src="health.js"></script>
+    <script src="map.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>

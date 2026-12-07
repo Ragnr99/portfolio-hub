@@ -68,7 +68,7 @@ export const PROJECTS: Project[] = [
     accent: 'from-orange-500 via-amber-400 to-rose-500',
     iconTint: 'bg-orange-100 dark:bg-orange-900/40 text-orange-600 dark:text-orange-300',
     demoUrl: '/daybreak',
-    demoLabel: 'Try Daybreak',
+    demoLabel: 'Open Daybreak',
     githubUrl: 'https://github.com/Ragnr99/daily-news',
     status: 'Beta',
   },

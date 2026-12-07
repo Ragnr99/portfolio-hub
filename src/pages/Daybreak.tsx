@@ -1,14 +1,13 @@
-import { useCallback, useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
-import { ArrowRight, Network, RefreshCw, Sunrise } from 'lucide-react'
+import { ArrowRight, ExternalLink, Network, Sunrise } from 'lucide-react'
 
-// The Daybreak news reader, embedded from its local web server.
-// Start it with:  cd C:\Users\Nicholas\PycharmProjects\daily-news && py -3.10 webapi.py
-const DAYBREAK_URL = 'http://127.0.0.1:8899/'
-
-// The live embed only works where the Daybreak server runs (Nicholas's PC);
-// public visitors get the showcase instead.
-const IS_LOCAL = ['localhost', '127.0.0.1'].includes(window.location.hostname)
+// The web version of Daybreak is a self-contained app in /public/daybreak-app (a copy of the
+// desktop UI plus web-api.js, which reads news JSON that a scheduled job publishes to the
+// daybreak-data repo). Deliberately a different path from this /daybreak route, so a direct
+// load or refresh lands on this page rather than the static app index.
+declare const __BUILD_ID__: string
+// ?v= changes on every deploy so browsers fetch the new copy instead of a cached one.
+const APP_URL = `${import.meta.env.BASE_URL}daybreak-app/index.html?v=${__BUILD_ID__}`
 
 const SHOTS = [
   {
@@ -79,106 +78,85 @@ function Gallery() {
 }
 
 export default function Daybreak() {
-  const [status, setStatus] = useState<'checking' | 'up' | 'down' | 'remote'>(
-    IS_LOCAL ? 'checking' : 'remote'
-  )
-
-  const check = useCallback(() => {
-    if (!IS_LOCAL) return
-    setStatus('checking')
-    fetch(DAYBREAK_URL, { mode: 'no-cors' })
-      .then(() => setStatus('up'))
-      .catch(() => setStatus('down'))
-  }, [])
-
-  useEffect(() => {
-    check()
-  }, [check])
-
-  if (status === 'remote') {
-    return (
-      <div className="py-16 space-y-14">
-        <div className="max-w-2xl mx-auto text-center space-y-6">
-        <div className="w-16 h-16 bg-orange-100 dark:bg-orange-900/30 rounded-2xl flex items-center justify-center mx-auto">
-          <Sunrise size={32} className="text-orange-600 dark:text-orange-400" />
+  return (
+    <div className="space-y-6">
+      <div className="flex items-start justify-between gap-4 flex-wrap">
+        <div className="flex items-center gap-4">
+          <div className="w-14 h-14 rounded-xl flex items-center justify-center bg-orange-100 dark:bg-orange-900/30 text-orange-600 dark:text-orange-400">
+            <Sunrise size={28} />
+          </div>
+          <div>
+            <h1 className="text-3xl font-bold text-gray-900 dark:text-white">Daybreak</h1>
+            <p className="text-gray-500 dark:text-gray-400">
+              A calm news reader that shows every story from the whole political spectrum.
+            </p>
+          </div>
         </div>
-        <h1 className="text-3xl font-bold text-gray-900 dark:text-white">Daybreak</h1>
-        <p className="text-lg text-gray-600 dark:text-gray-300">
-          A calm, private desktop news reader. ~800 articles a day from ~45 sources across
-          the political spectrum, every story color-coded by lean, full article text in-app,
-          blindspot detection, and a weekly media-diet balance score. No ads, no account,
-          no tracking. Everything runs on-device.
-        </p>
-        <p className="text-gray-500 dark:text-gray-400">
-          Windows only, free, no install. Unzip and run. If Windows shows a SmartScreen
-          warning, click "More info" then "Run anyway" (it's unsigned, not unsafe).
-        </p>
-        <div className="flex justify-center gap-4">
-          <a
-            href={`${import.meta.env.BASE_URL}Daybreak.zip`}
-            download
-            className="inline-block px-6 py-3 bg-orange-600 dark:bg-orange-500 text-white rounded-lg font-medium hover:bg-orange-700 dark:hover:bg-orange-600 transition-colors"
-          >
-            Download for Windows (28 MB)
-          </a>
-          <a
-            href="https://github.com/Ragnr99/daily-news"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-block px-6 py-3 bg-gray-800 dark:bg-gray-700 text-white rounded-lg font-medium hover:bg-gray-900 dark:hover:bg-gray-600 transition-colors"
-          >
-            View the code
-          </a>
-        </div>
-        <Link
-          to="/daybreak/clustering"
-          className="inline-flex items-center gap-2 text-orange-600 dark:text-orange-400 font-medium hover:underline"
+        <a
+          href={APP_URL}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="flex items-center gap-2 px-4 py-2.5 bg-gray-900 dark:bg-white text-white dark:text-gray-900 rounded-lg hover:opacity-85 transition-opacity font-medium"
         >
-          <Network size={18} />
-          How it finds blindspots without AI
-          <ArrowRight size={16} />
-        </Link>
+          Open full screen <ExternalLink size={16} />
+        </a>
+      </div>
+
+      <div className="rounded-2xl border border-gray-200 dark:border-gray-700 overflow-hidden shadow-sm bg-[#F4F1EA]">
+        <iframe
+          src={APP_URL}
+          title="Daybreak news reader"
+          className="w-full h-[82vh] block border-0"
+          loading="lazy"
+        />
+      </div>
+
+      <p className="text-sm text-gray-500 dark:text-gray-400">
+        Headlines refresh about every 30 minutes. What you read, save and your Balance score stay in
+        your own browser only. Tip: use <span className="font-medium">Open full screen</span> for more room.
+        Headlines and short summaries link to the original publishers.
+      </p>
+
+      <div className="py-10 space-y-14">
+        <div className="max-w-2xl mx-auto text-center space-y-6">
+          <h2 className="text-2xl font-bold text-gray-900 dark:text-white">Prefer a desktop app?</h2>
+          <p className="text-lg text-gray-600 dark:text-gray-300">
+            The Windows version reads ~800 articles a day from ~45 sources, shows the full article
+            text in-app, tracks live markets, and keeps everything on your device. No ads, no account,
+            no tracking.
+          </p>
+          <p className="text-gray-500 dark:text-gray-400">
+            Free, no install. Unzip and run. If Windows shows a SmartScreen warning, click "More info"
+            then "Run anyway" (it's unsigned, not unsafe).
+          </p>
+          <div className="flex justify-center gap-4 flex-wrap">
+            <a
+              href={`${import.meta.env.BASE_URL}Daybreak.zip`}
+              download
+              className="inline-block px-6 py-3 bg-orange-600 dark:bg-orange-500 text-white rounded-lg font-medium hover:bg-orange-700 dark:hover:bg-orange-600 transition-colors"
+            >
+              Download for Windows (28 MB)
+            </a>
+            <a
+              href="https://github.com/Ragnr99/daily-news"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-block px-6 py-3 bg-gray-800 dark:bg-gray-700 text-white rounded-lg font-medium hover:bg-gray-900 dark:hover:bg-gray-600 transition-colors"
+            >
+              View the code
+            </a>
+          </div>
+          <Link
+            to="/daybreak/clustering"
+            className="inline-flex items-center gap-2 text-orange-600 dark:text-orange-400 font-medium hover:underline"
+          >
+            <Network size={18} />
+            How it finds blindspots without AI
+            <ArrowRight size={16} />
+          </Link>
         </div>
         <Gallery />
       </div>
-    )
-  }
-
-  if (status !== 'up') {
-    return (
-      <div className="max-w-xl mx-auto text-center py-24 space-y-6">
-        <div className="w-16 h-16 bg-orange-100 dark:bg-orange-900/30 rounded-2xl flex items-center justify-center mx-auto">
-          <Sunrise size={32} className="text-orange-600 dark:text-orange-400" />
-        </div>
-        <h1 className="text-3xl font-bold text-gray-900 dark:text-white">Daybreak</h1>
-        {status === 'checking' ? (
-          <p className="text-gray-600 dark:text-gray-300">Looking for the Daybreak server…</p>
-        ) : (
-          <>
-            <p className="text-gray-600 dark:text-gray-300">
-              The Daybreak server isn't running. Start it, then hit retry:
-            </p>
-            <code className="block bg-gray-100 dark:bg-gray-800 text-gray-800 dark:text-gray-200 rounded-lg px-4 py-3 text-sm">
-              cd C:\Users\Nicholas\PycharmProjects\daily-news && py -3.10 webapi.py
-            </code>
-            <button
-              onClick={check}
-              className="inline-flex items-center gap-2 px-6 py-3 bg-blue-600 dark:bg-blue-500 text-white rounded-lg font-medium hover:bg-blue-700 dark:hover:bg-blue-600 transition-colors"
-            >
-              <RefreshCw size={18} /> Retry
-            </button>
-          </>
-        )}
-      </div>
-    )
-  }
-
-  return (
-    <iframe
-      src={DAYBREAK_URL}
-      title="Daybreak news reader"
-      className="w-full rounded-xl border border-gray-200 dark:border-gray-700 bg-[#F4F1EA]"
-      style={{ height: 'calc(100vh - 9rem)' }}
-    />
+    </div>
   )
 }

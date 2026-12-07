@@ -39,21 +39,20 @@ export default function Home() {
             Nicholas Lubold
           </p>
           <h1 className="font-display text-5xl md:text-7xl font-bold tracking-tight text-gray-900 dark:text-white animate-fade-up">
-            I build things{' '}
+            Small tools,{' '}
             <span className="bg-gradient-to-r from-indigo-500 via-sky-500 to-cyan-400 bg-clip-text text-transparent">
-              that work.
+              made simple.
             </span>
           </h1>
           <p className="text-lg md:text-xl text-gray-600 dark:text-gray-300 max-w-2xl mx-auto animate-fade-up-slow">
-            By day I run a Sheetz store. On my own time I'm usually buried in some project,
-            fixing whatever's been bugging me lately.
+            Sites and tools that each do one thing. By day I run a Sheetz store.
           </p>
           <div className="flex flex-wrap justify-center gap-3 pt-2 animate-fade-up-slow">
             <Link
               to="/projects"
               className="inline-flex items-center gap-2 px-6 py-3 bg-gradient-to-r from-indigo-600 to-sky-500 text-white rounded-xl font-medium shadow-lg shadow-indigo-500/25 hover:shadow-indigo-500/40 hover:-translate-y-0.5 transition-all"
             >
-              See my work <ArrowRight size={18} />
+              Projects <ArrowRight size={18} />
             </Link>
             <a
               href="https://github.com/Ragnr99"
@@ -81,7 +80,7 @@ export default function Home() {
           Start here
         </h2>
         <p className="text-gray-500 dark:text-gray-400 text-center mb-10">
-          The stuff worth clicking, up front.
+          A few to try first.
         </p>
         <div className="grid md:grid-cols-3 gap-6">
           {FEATURED.map((f) => {
@@ -116,13 +115,13 @@ export default function Home() {
       {/* Skills */}
       <section className="max-w-6xl mx-auto w-full bg-white dark:bg-gray-800 rounded-2xl border border-gray-200 dark:border-gray-700 p-8 md:p-10">
         <h2 className="font-display text-2xl font-bold text-gray-900 dark:text-white mb-8">
-          What I bring
+          Skills
         </h2>
         <div className="grid md:grid-cols-2 gap-8">
           <div>
-            <h3 className="text-sm font-semibold tracking-wide uppercase text-gray-400 dark:text-gray-500 mb-4">Execution & Operations</h3>
+            <h3 className="text-sm font-semibold tracking-wide uppercase text-gray-400 dark:text-gray-500 mb-4">Work</h3>
             <div className="flex flex-wrap gap-2">
-              {['Product Direction', 'Shipping', 'P&L Management', 'Team Leadership', 'Process Optimization', 'Data Analysis'].map((skill) => (
+              {['P&L Management', 'Team Leadership', 'Process Optimization', 'Data Analysis'].map((skill) => (
                 <span key={skill} className="px-4 py-1.5 bg-gray-100 dark:bg-gray-700 text-gray-700 dark:text-gray-200 rounded-full text-sm font-medium">
                   {skill}
                 </span>
@@ -130,7 +129,7 @@ export default function Home() {
             </div>
           </div>
           <div>
-            <h3 className="text-sm font-semibold tracking-wide uppercase text-gray-400 dark:text-gray-500 mb-4">The stack these run on</h3>
+            <h3 className="text-sm font-semibold tracking-wide uppercase text-gray-400 dark:text-gray-500 mb-4">Built with</h3>
             <div className="flex flex-wrap gap-2">
               {['Python', 'TypeScript', 'React', 'Node.js', 'TailwindCSS', 'SQLite', 'Git'].map((skill) => (
                 <span key={skill} className="px-4 py-1.5 bg-gray-100 dark:bg-gray-700 text-gray-700 dark:text-gray-200 rounded-full text-sm font-medium">
@@ -146,26 +145,16 @@ export default function Home() {
       <section className="max-w-3xl mx-auto w-full">
         <div className="h-1.5 rounded-full bg-gradient-to-r from-indigo-500 via-sky-500 to-cyan-400 mb-8" />
         <h2 className="font-display text-3xl font-bold text-gray-900 dark:text-white mb-6">
-          About me
+          About
         </h2>
         <div className="space-y-5 text-lg text-gray-600 dark:text-gray-300 leading-relaxed">
           <p>
-            I run a Sheetz store. Most of the job is keeping a team and a P&amp;L pointed the
-            right way while the day does its best to come apart, which turns out to be decent
-            training for building things. I've got a CS degree from Penn State too, so the
-            technical side isn't a foreign language to me.
+            I run a Sheetz store, and I have a CS degree from Penn State. In my free time I
+            build small things I wanted for myself.
           </p>
           <p>
-            Most of what's on here started as something I wanted for myself. Daybreak came out
-            of wanting a saner way to read the news, and the rest are pretty much the same
-            story. I actually use them, too. Daybreak is still my morning news, the damage
-            calculator is accurate right down to the real Gen 9 numbers, and the arcade games
-            are just fun. None of it is a demo I threw up to look busy.
-          </p>
-          <p>
-            I build in my free time because I like the part where an idea turns into something
-            I can actually open and use. It's all live, and the code's public if you feel like
-            poking around.
+            Daybreak came from wanting a calmer way to read the news, and I still use it. The
+            rest are much the same. It is all live, and the code is public if you want to look.
           </p>
         </div>
       </section>

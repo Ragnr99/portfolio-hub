@@ -21,6 +21,7 @@ import PalQuests from './pages/PalQuests'
 import PalPage from './pages/PalPage'
 import PokemonPage from './pages/PokemonPage'
 import Deckbook from './pages/Deckbook'
+import Battler from './pages/Battler'
 
 /**
  * Names the tab on every navigation. Sits above <Layout> rather than inside it
@@ -58,6 +59,7 @@ function App() {
             <Route path="/palworld/quests" element={<PalQuests />} />
             <Route path="/palworld/pal/:slug" element={<PalPage />} />
             <Route path="/deckbook" element={<Deckbook />} />
+            <Route path="/battler" element={<Battler />} />
           </Routes>
         </Layout>
         </NavStackProvider>

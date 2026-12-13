@@ -122,7 +122,7 @@ export default function Pokedex() {
   const fetchPokemonList = async () => {
     try {
       setLoading(true)
-      const response = await fetch(`${import.meta.env.BASE_URL}pokemon-data.json`)
+      const response = await fetch(`${import.meta.env.BASE_URL}pokemon-list.json`)
       const data = await response.json()
 
       const basics = new Map<number, PokemonBasic>()

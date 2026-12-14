@@ -1608,7 +1608,11 @@ body[data-cmdr="fynn"] .cedhna b::before{width:7px;height:10px;clip-path:none;-w
 .sitebar .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:46px}
 .sb-brand{font-weight:700;letter-spacing:.02em;color:var(--ink);text-decoration:none;font-size:.95rem}
 .sb-nav{display:flex;gap:.25rem}
-.sb-nav a{color:var(--muted);text-decoration:none;font-size:.9rem;font-weight:600;padding:.4rem .8rem;border-radius:999px}
+.sb-nav a{color:var(--muted);text-decoration:none;font-size:.9rem;font-weight:600;padding:.4rem .8rem;border-radius:999px;white-space:nowrap}
+/* phonefix 2026-12-13: no sideways overhang from full-bleed bands; phone nav + commander tiles */
+body{overflow-x:clip}
+@media (max-width:640px){.sitebar .wrap{gap:.2rem .5rem;flex-wrap:wrap;padding-block:.35rem}.sb-nav{flex-wrap:wrap}.sb-nav a{padding:.35rem .6rem;font-size:.85rem}.sb-brand{white-space:nowrap}
+  .cpick{grid-auto-flow:row;grid-template-columns:repeat(auto-fit,minmax(128px,1fr))}.cpk b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;display:block}}
 .sb-nav a:hover{color:var(--ink);background:color-mix(in srgb,var(--ink) 7%,transparent)}
 .sb-nav a[aria-current]{color:var(--bg);background:var(--ink)}
 body.in-col header.mast,body.in-col .cpickwrap,body.in-col nav.tabs{display:none}

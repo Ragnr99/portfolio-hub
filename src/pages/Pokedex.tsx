@@ -184,8 +184,20 @@ export default function Pokedex() {
         p.id === parseInt(query)
       )
 
-      // If the query matches by name/number, use that
-      if (quickFiltered.length > 0) {
+      // An exact type name (fire, water, dragon...) lists every Pokemon of
+      // that type, alongside any name matches.
+      const exactTypeMatches = filtered.filter(p =>
+        pokemonBasicData.get(p.id!)?.types.some(type => type.toLowerCase() === query)
+      )
+
+      if (exactTypeMatches.length > 0) {
+        const keep = new Set<number>([
+          ...quickFiltered.map(p => p.id!),
+          ...exactTypeMatches.map(p => p.id!),
+        ])
+        filtered = filtered.filter(p => keep.has(p.id!))
+      } else if (quickFiltered.length > 0) {
+        // If the query matches by name/number, use that
         filtered = quickFiltered
       } else {
         // Check if searching by type or move (requires loading basic data)

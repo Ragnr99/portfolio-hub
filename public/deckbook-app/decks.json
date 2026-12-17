@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-13T18:16:23",
+ "updated": "2026-12-16T19:00:40",
  "commander": [
   {
    "id": "yshtola",
@@ -819,6 +819,394 @@
      "name": "Island",
      "qty": 8,
      "scryfallId": "b92ec9f6-a56d-40c6-aee2-7d5e1524c985"
+    }
+   ]
+  },
+  {
+   "id": "atraxa",
+   "commander": "Atraxa, Praetors' Voice",
+   "name": "My Deck",
+   "colors": "BGUW",
+   "updated": "",
+   "cards": [
+    {
+     "name": "Atraxa, Praetors' Voice",
+     "qty": 1
+    },
+    {
+     "name": "Arcane Signet",
+     "qty": 1,
+     "scryfallId": "4c861c4c-0520-46d9-b281-63a1188417dc"
+    },
+    {
+     "name": "Astral Cornucopia",
+     "qty": 1
+    },
+    {
+     "name": "Chromatic Lantern",
+     "qty": 1
+    },
+    {
+     "name": "Contagion Engine",
+     "qty": 1
+    },
+    {
+     "name": "Everflowing Chalice",
+     "qty": 1,
+     "scryfallId": "f4cb8ada-49b6-4cc1-ba46-4b90896f7a8b"
+    },
+    {
+     "name": "Fellwar Stone",
+     "qty": 1
+    },
+    {
+     "name": "Glistening Sphere",
+     "qty": 1
+    },
+    {
+     "name": "Lightning Greaves",
+     "qty": 1
+    },
+    {
+     "name": "Sol Ring",
+     "qty": 1,
+     "scryfallId": "1abcafa9-0f27-482f-95a9-24520f0106b8"
+    },
+    {
+     "name": "Breeding Pool",
+     "qty": 1
+    },
+    {
+     "name": "Command Tower",
+     "qty": 1,
+     "scryfallId": "9ac9c12b-5135-4124-b01b-336560907940"
+    },
+    {
+     "name": "Exotic Orchard",
+     "qty": 1,
+     "scryfallId": "47c2b572-b54a-444c-8d74-b005e94d751f"
+    },
+    {
+     "name": "Flooded Strand",
+     "qty": 1
+    },
+    {
+     "name": "Forest",
+     "qty": 4,
+     "scryfallId": "d232fcc2-12f6-401a-b1aa-ddff11cb9378"
+    },
+    {
+     "name": "Godless Shrine",
+     "qty": 1
+    },
+    {
+     "name": "Hallowed Fountain",
+     "qty": 1
+    },
+    {
+     "name": "Indatha Triome",
+     "qty": 1
+    },
+    {
+     "name": "Island",
+     "qty": 3,
+     "scryfallId": "b92ec9f6-a56d-40c6-aee2-7d5e1524c985"
+    },
+    {
+     "name": "Karn's Bastion",
+     "qty": 1
+    },
+    {
+     "name": "Marsh Flats",
+     "qty": 1
+    },
+    {
+     "name": "Misty Rainforest",
+     "qty": 1
+    },
+    {
+     "name": "Opulent Palace",
+     "qty": 1
+    },
+    {
+     "name": "Overgrown Tomb",
+     "qty": 1
+    },
+    {
+     "name": "Path of Ancestry",
+     "qty": 1,
+     "scryfallId": "4dd83a5d-1908-4141-8449-fac5e77cd6c0"
+    },
+    {
+     "name": "Plains",
+     "qty": 3,
+     "scryfallId": "ee86ac2f-f398-4422-8721-8ac859fbf5bc"
+    },
+    {
+     "name": "Polluted Delta",
+     "qty": 1
+    },
+    {
+     "name": "Raffine's Tower",
+     "qty": 1
+    },
+    {
+     "name": "Sandsteppe Citadel",
+     "qty": 1
+    },
+    {
+     "name": "Seaside Citadel",
+     "qty": 1
+    },
+    {
+     "name": "Spara's Headquarters",
+     "qty": 1
+    },
+    {
+     "name": "Swamp",
+     "qty": 3,
+     "scryfallId": "f66094ef-059b-4511-aa6e-835906736de4"
+    },
+    {
+     "name": "Temple Garden",
+     "qty": 1
+    },
+    {
+     "name": "Verdant Catacombs",
+     "qty": 1
+    },
+    {
+     "name": "Watery Grave",
+     "qty": 1
+    },
+    {
+     "name": "Windswept Heath",
+     "qty": 1
+    },
+    {
+     "name": "Zagoth Triome",
+     "qty": 1
+    },
+    {
+     "name": "Birds of Paradise",
+     "qty": 1,
+     "scryfallId": "31c9d029-c568-4728-bf74-9d02b6772f48"
+    },
+    {
+     "name": "Blightbelly Rat",
+     "qty": 1
+    },
+    {
+     "name": "Blighted Agent",
+     "qty": 1
+    },
+    {
+     "name": "Bloated Contaminator",
+     "qty": 1
+    },
+    {
+     "name": "Bloom Tender",
+     "qty": 1
+    },
+    {
+     "name": "Cankerbloom",
+     "qty": 1
+    },
+    {
+     "name": "Contaminant Grafter",
+     "qty": 1
+    },
+    {
+     "name": "Deepglow Skate",
+     "qty": 1
+    },
+    {
+     "name": "Dreamtide Whale",
+     "qty": 1
+    },
+    {
+     "name": "Evolution Sage",
+     "qty": 1
+    },
+    {
+     "name": "Ezuri, Stalker of Spheres",
+     "qty": 1
+    },
+    {
+     "name": "Flux Channeler",
+     "qty": 1
+    },
+    {
+     "name": "Ichor Rats",
+     "qty": 1
+    },
+    {
+     "name": "Ixhel, Scion of Atraxa",
+     "qty": 1
+    },
+    {
+     "name": "Metastatic Evangel",
+     "qty": 1
+    },
+    {
+     "name": "Plague Stinger",
+     "qty": 1
+    },
+    {
+     "name": "Skithiryx, the Blight Dragon",
+     "qty": 1,
+     "scryfallId": "c930c9cc-1b64-4f36-afe2-6bf120a74ce2"
+    },
+    {
+     "name": "Skrelv, Defector Mite",
+     "qty": 1
+    },
+    {
+     "name": "Tainted Observer",
+     "qty": 1
+    },
+    {
+     "name": "Tekuthal, Inquiry Dominus",
+     "qty": 1
+    },
+    {
+     "name": "Thrummingbird",
+     "qty": 1
+    },
+    {
+     "name": "Venerated Rotpriest",
+     "qty": 1
+    },
+    {
+     "name": "Voidwing Hybrid",
+     "qty": 1
+    },
+    {
+     "name": "Vorinclex, Monstrous Raider",
+     "qty": 1
+    },
+    {
+     "name": "Brokers Ascendancy",
+     "qty": 1
+    },
+    {
+     "name": "Doubling Season",
+     "qty": 1
+    },
+    {
+     "name": "Inexorable Tide",
+     "qty": 1,
+     "scryfallId": "8f41e281-fcbb-450b-8a67-7b072c55c6f0"
+    },
+    {
+     "name": "Innkeeper's Talent",
+     "qty": 1
+    },
+    {
+     "name": "Norn's Decree",
+     "qty": 1
+    },
+    {
+     "name": "Rhystic Study",
+     "qty": 1,
+     "scryfallId": "9f37c5b6-a59c-45cd-9a99-e9357fe9ea1b"
+    },
+    {
+     "name": "Smothering Tithe",
+     "qty": 1
+    },
+    {
+     "name": "Counterspell",
+     "qty": 1
+    },
+    {
+     "name": "Cyclonic Rift",
+     "qty": 1
+    },
+    {
+     "name": "Experimental Augury",
+     "qty": 1
+    },
+    {
+     "name": "Heroic Intervention",
+     "qty": 1
+    },
+    {
+     "name": "Infectious Bite",
+     "qty": 1
+    },
+    {
+     "name": "Path to Exile",
+     "qty": 1
+    },
+    {
+     "name": "Prologue to Phyresis",
+     "qty": 1
+    },
+    {
+     "name": "Swords to Plowshares",
+     "qty": 1,
+     "scryfallId": "06554274-78ee-4bfc-b203-b81cb4639427"
+    },
+    {
+     "name": "Teferi's Protection",
+     "qty": 1
+    },
+    {
+     "name": "Vraska's Fall",
+     "qty": 1
+    },
+    {
+     "name": "Ajani, Sleeper Agent",
+     "qty": 1
+    },
+    {
+     "name": "Oko, Thief of Crowns",
+     "qty": 1
+    },
+    {
+     "name": "Tamiyo, Field Researcher",
+     "qty": 1
+    },
+    {
+     "name": "Teferi, Master of Time",
+     "qty": 1
+    },
+    {
+     "name": "Vraska, Betrayal's Sting",
+     "qty": 1
+    },
+    {
+     "name": "Cultivate",
+     "qty": 1
+    },
+    {
+     "name": "Drown in Ichor",
+     "qty": 1
+    },
+    {
+     "name": "Farseek",
+     "qty": 1
+    },
+    {
+     "name": "Infectious Inquiry",
+     "qty": 1
+    },
+    {
+     "name": "Nature's Lore",
+     "qty": 1
+    },
+    {
+     "name": "Phyresis Outbreak",
+     "qty": 1
+    },
+    {
+     "name": "Tezzeret's Gambit",
+     "qty": 1
+    },
+    {
+     "name": "Unnatural Restoration",
+     "qty": 1
     }
    ]
   },

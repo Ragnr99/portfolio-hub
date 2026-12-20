@@ -1791,10 +1791,9 @@ body.in-col .wrap:has(#sbx){max-width:1560px}
 .sbx-seg{display:none;gap:.4rem;margin-bottom:.6rem}
 .sbx-seg button{flex:1;padding:.5rem;border-radius:8px;border:1px solid var(--line);background:var(--surface);color:var(--ink)}
 .sbx-seg button[aria-pressed=true]{background:var(--accent-soft);border-color:var(--accent)}
-.sbx-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(440px,36%);gap:1rem;align-items:start}
-.sbx-deckcol{grid-column:1;grid-row:1}.sbx-poolcol{grid-column:2;grid-row:1}.sbx-statcol{grid-column:1/-1;grid-row:2}
+.sbx-grid{display:grid;grid-template-columns:minmax(0,1fr) 430px;gap:1rem;align-items:start}
+.sbx-deckcol{grid-column:1;grid-row:1}.sbx-statcol{grid-column:2;grid-row:1;position:sticky;top:.75rem;max-height:calc(100vh - 1.5rem);overflow:auto}.sbx-poolcol{grid-column:1/-1;grid-row:2}
 .sbx-col{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:.9rem;box-shadow:var(--shadow-card);min-width:0}
-.sbx-poolcol{max-height:calc(100vh - 1.5rem);overflow:auto;position:sticky;top:.75rem}
 .sbx-res{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:.45rem;margin-top:.6rem}
 .sbx-res>*{min-width:0}.sbx-res>p,.sbx-res>.sbx-more,.sbx-res>.sbx-online,.sbx-res>.sbx-mut{grid-column:1/-1}
 .sbx h3{display:flex;gap:.5rem;align-items:baseline;margin:.9rem 0 .35rem}.sbx h3 span,.sbx h3 small{color:var(--muted);font-weight:500;letter-spacing:0;text-transform:none}
@@ -1868,7 +1867,7 @@ body.in-col .wrap:has(#sbx){max-width:1560px}
 .sbx-hbtns{display:flex;gap:.4rem;margin:.3rem 0 .6rem}
 .sbx-hcards{display:grid;grid-template-columns:repeat(auto-fill,minmax(92px,1fr));gap:.4rem}.sbx-hcards img{width:100%;border-radius:6px}
 .sbx textarea{width:100%;resize:vertical}
-@media(max-width:1100px){.sbx-grid{grid-template-columns:1fr}.sbx-deckcol,.sbx-poolcol,.sbx-statcol{grid-column:1;grid-row:auto}.sbx-poolcol{position:static;max-height:none}}
+@media(max-width:1100px){.sbx-grid{grid-template-columns:1fr}.sbx-deckcol,.sbx-poolcol,.sbx-statcol{grid-column:1;grid-row:auto}.sbx-statcol{position:static;max-height:none}}
 @media(max-width:820px){.sbx-seg{display:flex}.sbx-grid{display:block}.sbx-col{display:none;margin-bottom:.8rem}
  .sbx-grid[data-pane=deck] .sbx-deckcol,.sbx-grid[data-pane=pool] .sbx-poolcol,.sbx-grid[data-pane=stats] .sbx-statcol{display:block}
  .sbx-kpis{grid-template-columns:repeat(2,1fr)}.sbx-chk{grid-template-columns:1fr 2.4rem 3rem 3.6rem}}
@@ -1916,6 +1915,45 @@ body.in-col .wrap:has(#sbx){max-width:1560px}
 .sbx-nocmd input{width:100%;margin-top:.3rem}
 @media(max-width:600px){.sbx-dkart{width:100%;height:80px}.sbx-bar .sbx-name{max-width:none}}
 /*SANDBOXCSS-END*/
+
+.sbx-dhead{display:grid;grid-template-columns:minmax(260px,380px) 1fr;gap:.9rem;align-items:center;margin-bottom:.9rem}
+.sbx-dctl{display:flex;flex-direction:column;gap:.15rem}.sbx-dctl .sbx-count{margin:.1rem 0}
+.sbx-panels{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));grid-auto-flow:dense;gap:.8rem;align-items:start}
+.sbx-panels.sbx-pg{grid-template-columns:repeat(auto-fill,minmax(330px,1fr))}
+.sbx-pan{min-width:0;margin:0;padding:.55rem .7rem .6rem;background:var(--surface-2);border:1px solid var(--line);border-top:3px solid var(--muted);border-radius:12px}
+.sbx-pan.sbx-w2{grid-column:span 2}
+.sbx-pan.sbx-w2:not(.x){--ic:2}
+.sbx-w2>.sbx-row{break-inside:avoid}
+.sbx-pan.sbx-w2{column-count:2;column-gap:1rem}.sbx-pan.sbx-w2>h3{column-span:all}
+.sbx-pan.sbx-w2>.sbx-gridv{column-span:all}
+.sbx-pan h3{margin:.1rem 0 .4rem;font-size:.95rem;text-transform:uppercase;letter-spacing:.08em}
+.sbx-pan[data-k=Creature]{border-top-color:#6fae7d}.sbx-pan[data-k=Instant]{border-top-color:#5a8fd6}.sbx-pan[data-k=Sorcery]{border-top-color:#d2705f}.sbx-pan[data-k=Artifact]{border-top-color:#b3a98f}.sbx-pan[data-k=Enchantment]{border-top-color:#c79ae0}.sbx-pan[data-k=Planeswalker],.sbx-pan[data-k=Battle]{border-top-color:#e2c27a}.sbx-pan[data-k=Land]{border-top-color:#8b7f96}
+.sbx-pan[data-k=Maybe]{border-top-style:dashed}
+@media(max-width:820px){.sbx-dhead{grid-template-columns:1fr}.sbx-panels,.sbx-panels.sbx-pg{grid-template-columns:1fr}.sbx-pan.sbx-w2{grid-column:auto;column-count:1}}
+
+/* wide pool: full-width card tiles, details on hover */
+#sbFilters{display:grid;grid-template-columns:repeat(auto-fit,minmax(360px,1fr));gap:0 2rem;align-items:start}
+#sbFilters>.sbx-search{grid-column:1/-1}
+.sbx-res{display:block;margin-top:.7rem}
+.sbx-rhead{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.5rem;margin:.2rem 0 .5rem}.sbx-rhead p{margin:0}
+.sbx-tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(172px,1fr));gap:.3rem}
+.sbx-tile{position:relative;aspect-ratio:488/680;border-radius:8px;overflow:hidden;background:var(--surface-2);outline:none}
+.sbx-tile>img{width:100%;height:100%;object-fit:cover;display:block}
+.sbx-tile.in{box-shadow:0 0 0 2px var(--accent)}
+.sbx-inb{position:absolute;top:5px;left:5px;font-style:normal;font-size:.7rem;font-weight:700;background:var(--accent);color:#fff;border-radius:99px;padding:.05rem .5rem}.sbx-inm{background:#555}
+.sbx-tov{position:absolute;inset:0;display:flex;flex-direction:column;gap:.25rem;padding:.55rem;background:linear-gradient(180deg,rgba(8,6,16,.9),rgba(8,6,16,.97));color:#eee;opacity:0;pointer-events:none;transition:opacity .12s;overflow:hidden}
+.sbx-tile:hover .sbx-tov,.sbx-tile:focus-within .sbx-tov{opacity:1;pointer-events:auto}
+.sbx-tov>b{font-size:.92rem;line-height:1.2}
+.sbx-tm{display:flex;gap:.5rem;align-items:center;font-size:.76rem;color:#bbb;flex-wrap:wrap}.sbx-tm .pips{display:inline-flex;gap:1px}
+.sbx-tov>small{color:#aaa;font-size:.72rem;line-height:1.25}
+.sbx-tov .sbx-tags{margin-top:.1rem}.sbx-tov .sbx-tags span{background:rgba(255,255,255,.08);color:#ccc;border-color:rgba(255,255,255,.18)}
+.sbx-ta{display:flex;flex-wrap:wrap;gap:.3rem;margin-top:auto}
+.sbx-ta .sbx-add{flex:1 1 100%;padding:.4rem}.sbx-ta .sbx-mini{background:rgba(255,255,255,.1);color:#eee;border-color:rgba(255,255,255,.25);padding:.2rem .6rem;font-size:.8rem}
+.sbx-pager{display:flex;flex-wrap:wrap;gap:.25rem;align-items:center;margin:.5rem 0}
+.sbx-pager button{background:var(--surface-2);color:var(--ink);border:1px solid var(--line);border-radius:8px;min-width:2.2rem;padding:.3rem .6rem}
+.sbx-pager button[aria-current=true]{background:var(--accent);border-color:var(--accent);color:#fff}
+.sbx-pager button:disabled{opacity:.4;cursor:default}.sbx-gap{color:var(--muted);padding:0 .2rem}
+@media(max-width:820px){.sbx-tiles{grid-template-columns:repeat(auto-fill,minmax(130px,1fr))}.sbx-tov>small{display:none}}
 
 .sbx-dhead{display:grid;grid-template-columns:minmax(260px,380px) 1fr;gap:.9rem;align-items:center;margin-bottom:.9rem}
 .sbx-dctl{display:flex;flex-direction:column;gap:.15rem}.sbx-dctl .sbx-count{margin:.1rem 0}
@@ -3596,7 +3634,7 @@ const SB_ORDER=['Creature','Planeswalker','Battle','Instant','Sorcery','Artifact
 const SB_ROLES=[['ramp','Ramp'],['draw','Draw'],['removal','Removal'],['wipe','Wipes'],['counter','Counters'],['tutor','Tutors'],['protect','Protection'],['drain','Drain'],['stax','Stax'],['fast','Fast mana'],['cheat','Cost reducer'],['copy','Copy'],['free','Free spell']];
 const SB_BR={1:'Exhibition',2:'Battlecruiser',3:'Clash',4:'High-Power',5:'Unlimited'};
 let SBS=null;
-const SBUI={view:store.get('cdb-sbview','list'),dsort:'mv',libq:'',libsort:'recent',cedh:false,q:'',cols:new Set(),types:new Set(),role:'',src:'all',mvmin:'',mvmax:'',pmax:'',gc:false,own:false,idOnly:true,sort:'name',limit:60,online:[],onlineQ:'',onlineMsg:'',pane:'deck',hand:[],lib:[],tab:'curve',showImp:false};
+const SBUI={view:store.get('cdb-sbview','list'),dsort:'mv',libq:'',libsort:'recent',cedh:false,q:'',cols:new Set(),types:new Set(),role:'',src:'all',mvmin:'',mvmax:'',pmax:'',gc:false,own:false,idOnly:true,sort:'name',page:0,ps:60,sig:'',online:[],onlineQ:'',onlineMsg:'',pane:'deck',hand:[],lib:[],tab:'curve',showImp:false};
 const sbNew=(name)=>({id:'sb'+Date.now().toString(36)+Math.random().toString(36).slice(2,5),name:name||'New deck',cmd:'',cmd2:'',cards:{},side:{},notes:'',target:3,updated:Date.now()});
 function sbSave(){SBS.decks.forEach(d=>{if(d.id===SBS.cur)d.updated=Date.now()});store.set('cdb-sandbox',SBS)}
 function sbDeck(){return SBS.decks.find(d=>d.id===SBS.cur)||SBS.decks[0]}
@@ -3772,7 +3810,7 @@ views.sandbox=function(){sbInit();sbLoadExtras();return `<section class="view sb
  <div class="sbx-grid" data-pane="${SBUI.pane}">
   <div class="sbx-col sbx-deckcol" id="sbDeck"></div>
   <div class="sbx-col sbx-statcol" id="sbStats"></div>
-  <div class="sbx-col sbx-poolcol"><div id="sbFilters"></div><div id="sbRes" class="sbx-res"></div></div>
+  <div class="sbx-col sbx-poolcol" id="sbPool"><div id="sbFilters"></div><div id="sbRes" class="sbx-res"></div></div>
  </div></section>`};
 // ---------- history, dialogs ----------
 const SBH={};
@@ -3949,7 +3987,7 @@ function sbRenderFilters(){const el=$('#sbFilters');if(!el)return;const d=sbDeck
   <div class="sbx-chips"><span>Job</span>${SB_ROLES.map(([k,l])=>`<button type="button" class="${SBUI.role===k?'on':''}" data-sbrole="${k}">${l}</button>`).join('')}</div>
   <div class="sbx-nums"><label>Cost <input id="sbMin" type="number" min="0" max="16" value="${esc(SBUI.mvmin)}" placeholder="min"> to <input id="sbMax" type="number" min="0" max="16" value="${esc(SBUI.mvmax)}" placeholder="max"></label><label>Max price $ <input id="sbPmax" type="number" min="0" value="${esc(SBUI.pmax)}" placeholder="any"></label>
    <label><input type="checkbox" id="sbGc"${SBUI.gc?' checked':''}> Game Changers</label><label><input type="checkbox" id="sbCedh"${SBUI.cedh?' checked':''}> cEDH staples</label><label><input type="checkbox" id="sbOwn"${SBUI.own?' checked':''}> owned</label>
-   <label>Sort <select id="sbSort">${[['name','Name'],['mv','Cost'],['price','Price high']].map(([v,l])=>`<option value="${v}"${SBUI.sort===v?' selected':''}>${l}</option>`).join('')}</select></label></div>`}
+   <label>Sort <select id="sbSort">${[['name','Name'],['mv','Cost low to high'],['mvd','Cost high to low'],['price','Price high to low'],['pricel','Price low to high']].map(([v,l])=>`<option value="${v}"${SBUI.sort===v?' selected':''}>${l}</option>`).join('')}</select></label><label>Per page <select id="sbPS">${[30,60,120,240].map(v=>`<option value="${v}"${SBUI.ps===v?' selected':''}>${v}</option>`).join('')}</select></label></div>`}
 function sbFilter(){const d=sbDeck(),q=SBUI.q.trim().toLowerCase(),ci=sbCI(d);let names=Object.keys(D.cards);
   if(SBUI.src==='own')names=names.filter(n=>D.cards[n].o);
   else if(SBUI.src.startsWith('c:')){const cm=D.commanders[SBUI.src.slice(2)],s=new Set([...(cm.pool||[]),...(cm.theme||[])]);names=names.filter(n=>s.has(n))}
@@ -3962,14 +4000,26 @@ function sbFilter(){const d=sbDeck(),q=SBUI.q.trim().toLowerCase(),ci=sbCI(d);le
     if(SBUI.role&&!sbRoles(n).includes(SBUI.role))return false;
     if(mn!=null&&(c.mv||0)<mn)return false;if(mx!=null&&(c.mv||0)>mx)return false;if(pm!=null&&(c.p||0)>pm)return false;
     if(SBUI.gc&&!GC_CAT[n])return false;if(SBUI.cedh&&!SB_CEDH.has(n))return false;if(SBUI.own&&!c.o)return false;return true});
-  const k=SBUI.sort;names.sort((a,b)=>k==='mv'?(D.cards[a].mv||0)-(D.cards[b].mv||0)||a.localeCompare(b):k==='price'?(D.cards[b].p||0)-(D.cards[a].p||0):a.localeCompare(b));
+  const k=SBUI.sort;names.sort((a,b)=>k==='mv'?(D.cards[a].mv||0)-(D.cards[b].mv||0)||a.localeCompare(b):k==='mvd'?(D.cards[b].mv||0)-(D.cards[a].mv||0)||a.localeCompare(b):k==='pricel'?(D.cards[a].p||0)-(D.cards[b].p||0)||a.localeCompare(b):k==='price'?(D.cards[b].p||0)-(D.cards[a].p||0):a.localeCompare(b));
   return names}
-function sbRenderRes(){const el=$('#sbRes');if(!el)return;const d=sbDeck(),st=el.scrollTop,names=sbFilter(),show=names.slice(0,SBUI.limit);
-  const row=n=>{const c=D.cards[n],inD=sbQty(d,n),legal=SBUI.idOnly||!d.cmd||!(c.ci||'').split('').some(x=>'WUBRG'.includes(x)&&!sbCI(d).has(x));
+function sbRenderRes(){const el=$('#sbRes');if(!el)return;const d=sbDeck(),names=sbFilter();
+  const sig=JSON.stringify([SBUI.q,[...SBUI.cols],[...SBUI.types],SBUI.role,SBUI.src,SBUI.mvmin,SBUI.mvmax,SBUI.pmax,SBUI.gc,SBUI.cedh,SBUI.own,SBUI.idOnly,SBUI.sort,SBUI.ps]);
+  if(sig!==SBUI.sig){SBUI.sig=sig;SBUI.page=0}
+  const ps=SBUI.ps,pages=Math.max(1,Math.ceil(names.length/ps));if(SBUI.page>=pages)SBUI.page=pages-1;if(SBUI.page<0)SBUI.page=0;
+  const show=names.slice(SBUI.page*ps,(SBUI.page+1)*ps);
+  const tile=n=>{const c=D.cards[n],inD=sbQty(d,n),inS=(d.side||{})[n]||0;
     const isLeg=sbTypes(n).includes('Creature')&&/Legendary/.test(c.t||'')||/can be your commander/i.test(c.x||'');
-    return `<div class="sbx-card${inD?' in':''}"><img loading="lazy" src="${imgUrl(n)}" alt="" data-n="${esc(n)}"><div class="sbx-ci2"><b data-n="${esc(n)}">${esc(n)}</b>${pips(c.c)}<small>${esc(c.t||'')}</small><div class="sbx-tags">${sbRoles(n).filter(r=>r!=='tapped').slice(0,4).map(r=>`<span>${esc(ROLE_LABEL[r]||r)}</span>`).join('')}${GC_CAT[n]?'<span class="gc">Game Changer</span>':''}${SB_CEDH.has(n)?'<span class="gc">cEDH</span>':''}${SB_BANNED.has(n)?'<span class="bn">Banned</span>':''}${c.o?'<span class="ow">Owned</span>':''}${c.p?`<span class="pr">$${c.p.toFixed(2)}</span>`:''}</div></div><div class="sbx-acts"><button type="button" class="sbx-add" data-sbp="${esc(n)}" title="Add to deck">${inD?inD+' +':'+'}</button><button type="button" class="sbx-mini" data-sbside2="${esc(n)}" title="Add to maybeboard">maybe</button>${isLeg?`<button type="button" class="sbx-mini" data-sbcmd2="${esc(n)}" title="Make commander">cmdr</button>`:''}</div></div>`};
-  const tail=SBUI.q.trim().length>1||names.length===0?`<div class="sbx-online"><button type="button" data-sbact="online">Search all of Magic on Scryfall for "${esc(SBUI.q.trim()||'...')}"</button><p class="sbx-mut">${esc(SBUI.onlineMsg)}</p>${SBUI.online.filter(n=>SBUI.onlineQ===SBUI.q.trim()).map(row).join('')}</div>`:'';
-  el.innerHTML=`<p class="sbx-mut sbx-rc">${names.length} card${names.length===1?'':'s'}${SBUI.idOnly&&d.cmd?' in your commander\'s colors':''}</p>${show.map(row).join('')}${names.length>show.length?`<button type="button" class="sbx-more" data-sbact="more">Show ${Math.min(60,names.length-show.length)} more</button>`:''}${tail}`;el.scrollTop=st}
+    const legal=SBUI.idOnly||!d.cmd||!(c.ci||'').split('').some(x=>'WUBRG'.includes(x)&&!sbCI(d).has(x));
+    const tags=sbRoles(n).filter(r=>r!=='tapped').slice(0,5).map(r=>`<span>${esc(ROLE_LABEL[r]||r)}</span>`).join('')+(GC_CAT[n]?'<span class="gc">Game Changer</span>':'')+(SB_CEDH.has(n)?'<span class="gc">cEDH</span>':'')+(SB_BANNED.has(n)?'<span class="bn">Banned</span>':'')+(c.o?'<span class="ow">Owned</span>':'')+(legal?'':'<span class="bn">Off-color</span>');
+    return `<div class="sbx-tile${inD?' in':''}" tabindex="0"><img loading="lazy" src="${imgUrl(n)}" alt="${esc(n)}">${inD?`<em class="sbx-inb">${inD} in deck</em>`:inS?`<em class="sbx-inb sbx-inm">maybe</em>`:''}
+    <div class="sbx-tov"><b>${esc(n)}</b><div class="sbx-tm">${pips(c.c)}<span>${c.mv!=null?'MV '+c.mv:''}</span><span>${c.p?'$'+c.p.toFixed(2):''}</span></div><small>${esc(c.t||'')}</small><div class="sbx-tags">${tags}</div>
+    <div class="sbx-ta"><button type="button" class="sbx-add" data-sbp="${esc(n)}" title="Add to deck">${inD?inD+' +':'+ Add'}</button>${inD?`<button type="button" class="sbx-mini" data-sbm="${esc(n)}" title="Remove one">&minus;</button>`:''}<button type="button" class="sbx-mini" data-sbside2="${esc(n)}" title="Add to maybeboard">maybe</button>${isLeg?`<button type="button" class="sbx-mini" data-sbcmd2="${esc(n)}" title="Make commander">cmdr</button>`:''}</div></div></div>`};
+  const pg=()=>{if(pages<2)return'';const set=new Set([0,1,pages-1,pages-2,SBUI.page-1,SBUI.page,SBUI.page+1]);const L=[...set].filter(x=>x>=0&&x<pages).sort((a,b)=>a-b);let h='',last=-1;
+    L.forEach(x=>{if(last>=0&&x-last>1)h+='<span class="sbx-gap">...</span>';h+=`<button type="button" data-sbpg="${x}" aria-current="${x===SBUI.page}">${x+1}</button>`;last=x});
+    return `<div class="sbx-pager"><button type="button" data-sbpg="${SBUI.page-1}"${SBUI.page?'':' disabled'}>&larr; Prev</button>${h}<button type="button" data-sbpg="${SBUI.page+1}"${SBUI.page<pages-1?'':' disabled'}>Next &rarr;</button></div>`};
+  const tail=SBUI.q.trim().length>1||names.length===0?`<div class="sbx-online"><button type="button" data-sbact="online">Search all of Magic on Scryfall for "${esc(SBUI.q.trim()||'...')}"</button><p class="sbx-mut">${esc(SBUI.onlineMsg)}</p><div class="sbx-tiles">${SBUI.online.filter(n=>SBUI.onlineQ===SBUI.q.trim()).map(tile).join('')}</div></div>`:'';
+  const a=names.length?SBUI.page*ps+1:0,b=Math.min(names.length,(SBUI.page+1)*ps);
+  el.innerHTML=`<div class="sbx-rhead"><p class="sbx-mut sbx-rc">${names.length} card${names.length===1?'':'s'}${SBUI.idOnly&&d.cmd?' in your commander\'s colors':''}${names.length?' - showing '+a+' to '+b:''}</p>${pg()}</div><div class="sbx-tiles">${show.map(tile).join('')}</div>${pg()}${tail}`}
 function sbRenderAll(){sbRenderBar();sbRenderDeck();sbRenderStats();sbRenderFilters();sbRenderRes();const g=$('.sbx-grid');if(g)g.dataset.pane=SBUI.pane;document.querySelectorAll('.sbx-seg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.sbpane===SBUI.pane))}
 function sbRenderLive(){sbRenderDeck();sbRenderStats();sbRenderRes();sbRenderBar()}
 // ---------- wiring ----------
@@ -3980,6 +4030,7 @@ function sbWire(){const root=$('#sbx');if(!root)return;
   root.addEventListener('click',async e=>{const t=e.target.closest('button');if(!t)return;const g=a=>t.dataset[a];const d=sbDeck();
     if(SB_MUT.some(k=>g(k)!=null))sbPush();
     if(g('sbpane')){SBUI.pane=g('sbpane');$('.sbx-grid').dataset.pane=SBUI.pane;document.querySelectorAll('.sbx-seg button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.sbpane===SBUI.pane));return}
+    if(g('sbpg')!=null){SBUI.page=+g('sbpg');sbRenderRes();const r=$('#sbPool');if(r)r.scrollIntoView({block:'start'});return}
     if(g('sbview')){SBUI.view=g('sbview');store.set('cdb-sbview',SBUI.view);sbRenderDeck();return}
     if(g('sbp')){sbAdd(g('sbp'),1);sbRenderLive();return}
     if(g('sbm')){const n=g('sbm');if(d.cards[n]){d.cards[n]--;if(d.cards[n]<=0)delete d.cards[n]}sbSave();sbRenderLive();return}
@@ -3991,9 +4042,9 @@ function sbWire(){const root=$('#sbx');if(!root)return;
       if(!d.cmd)d.cmd=n;else if(!d.cmd2&&/Partner|Friends forever|Choose a Background|Doctor's companion/i.test(sbC(n).x+sbC(d.cmd).x))d.cmd2=n;else{if(d.cmd)d.cards[d.cmd]=(d.cards[d.cmd]||0)+1;d.cmd=n;d.cmd2=''}
       sbSave();sbRenderAll();return}
     if(g('sbnpick')){SBN.cmd=g('sbnpick');$('#sbNC').value='';sbCmdRes();return}
-    if(g('sbcol')){const k=g('sbcol');SBUI.cols.has(k)?SBUI.cols.delete(k):SBUI.cols.add(k);SBUI.limit=60;sbRenderFilters();sbRenderRes();return}
-    if(g('sbtype')){const k=g('sbtype');SBUI.types.has(k)?SBUI.types.delete(k):SBUI.types.add(k);SBUI.limit=60;sbRenderFilters();sbRenderRes();return}
-    if(g('sbrole')){SBUI.role=SBUI.role===g('sbrole')?'':g('sbrole');SBUI.limit=60;sbRenderFilters();sbRenderRes();return}
+    if(g('sbcol')){const k=g('sbcol');SBUI.cols.has(k)?SBUI.cols.delete(k):SBUI.cols.add(k);sbRenderFilters();sbRenderRes();return}
+    if(g('sbtype')){const k=g('sbtype');SBUI.types.has(k)?SBUI.types.delete(k):SBUI.types.add(k);sbRenderFilters();sbRenderRes();return}
+    if(g('sbrole')){SBUI.role=SBUI.role===g('sbrole')?'':g('sbrole');sbRenderFilters();sbRenderRes();return}
     if(g('sbtab')){SBUI.tab=g('sbtab');sbRenderStats();return}
     if(g('sbdk')){const id=g('id'),x=SBS.decks.find(y=>y.id===id);if(!x)return;const a=g('sbdk');
       if(a==='open'){SBS.cur=id;sbSave();sbModalClose();sbRenderAll()}
@@ -4009,7 +4060,7 @@ function sbWire(){const root=$('#sbx');if(!root)return;
       return}
     const a=g('sbact');if(!a)return;
     if(a==='cmdx')sbPush();
-    if(a==='more'){SBUI.limit+=60;sbRenderRes()}
+    
     else if(a==='mclose')sbModalClose();
     else if(a==='online'){const q=SBUI.q.trim();if(q)sbOnline(q)}
     else if(a==='lib')sbOpenLib();
@@ -4036,16 +4087,16 @@ function sbWire(){const root=$('#sbx');if(!root)return;
     else if(a==='hdraw'){if(SBUI.lib.length){SBUI.hand.push(SBUI.lib.shift());$('#sbHand').innerHTML=sbHandHtml()}}
   });
   root.addEventListener('input',e=>{const t=e.target;
-    if(t.id==='sbQ'){SBUI.q=t.value;SBUI.limit=60;sbRenderRes()}
+    if(t.id==='sbQ'){SBUI.q=t.value;sbRenderRes()}
     else if(t.id==='sbNotes'){sbDeck().notes=t.value;sbSave()}
     else if(t.id==='sbMin'){SBUI.mvmin=t.value;sbRenderRes()}else if(t.id==='sbMax'){SBUI.mvmax=t.value;sbRenderRes()}else if(t.id==='sbPmax'){SBUI.pmax=t.value;sbRenderRes()}
     else if(t.id==='sbNC')sbCmdRes();else if(t.id==='sbCmdQ')sbCmdQRes();
     else if(t.id==='sbLibQ'){SBUI.libq=t.value;$('#sbLibList').innerHTML=sbLibHtml()}});
   root.addEventListener('change',e=>{const t=e.target;
     if(t.id==='sbName'){const v=t.value.trim();if(v){sbDeck().name=v;sbSave()}else t.value=sbDeck().name}
-    else if(t.id==='sbSrc'){SBUI.src=t.value;SBUI.limit=60;sbRenderRes()}
+    else if(t.id==='sbSrc'){SBUI.src=t.value;sbRenderRes()}
     else if(t.id==='sbId'){SBUI.idOnly=t.checked;sbRenderRes()}else if(t.id==='sbGc'){SBUI.gc=t.checked;sbRenderRes()}else if(t.id==='sbOwn'){SBUI.own=t.checked;sbRenderRes()}else if(t.id==='sbCedh'){SBUI.cedh=t.checked;sbRenderRes()}
-    else if(t.id==='sbSort'){SBUI.sort=t.value;sbRenderRes()}
+    else if(t.id==='sbSort'){SBUI.sort=t.value;sbRenderRes()}else if(t.id==='sbPS'){SBUI.ps=+t.value;sbRenderRes()}
     else if(t.id==='sbDSort'){SBUI.dsort=t.value;sbRenderDeck()}
     else if(t.id==='sbLibSort'){SBUI.libsort=t.value;$('#sbLibList').innerHTML=sbLibHtml()}
     else if(t.id==='sbTarget'){sbDeck().target=+t.value;sbSave();sbRenderStats()}

@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-20T13:33:16",
+ "updated": "2026-12-20T13:38:34",
  "commander": [
   {
    "id": "yshtola",
@@ -22,10 +22,6 @@
      "name": "Alisaie Leveilleur",
      "qty": 1,
      "scryfallId": "ba96f831-02cb-4a74-a2e4-7f76444e3cd7"
-    },
-    {
-     "name": "An Offer You Can't Refuse",
-     "qty": 1
     },
     {
      "name": "Anguished Unmaking",
@@ -115,6 +111,11 @@
     {
      "name": "Esper Charm",
      "qty": 1
+    },
+    {
+     "name": "Exotic Orchard",
+     "qty": 1,
+     "scryfallId": "47c2b572-b54a-444c-8d74-b005e94d751f"
     },
     {
      "name": "Exquisite Blood",

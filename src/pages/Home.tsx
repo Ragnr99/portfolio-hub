@@ -113,7 +113,7 @@ export default function Home() {
           <div>
             <h3 className="text-sm font-semibold tracking-wide uppercase text-gray-400 dark:text-gray-500 mb-4">Work</h3>
             <div className="flex flex-wrap gap-2">
-              {['P&L Management', 'Team Leadership', 'Process Optimization', 'Data Analysis'].map((skill) => (
+              {['Data Analysis'].map((skill) => (
                 <span key={skill} className="px-4 py-1.5 bg-gray-100 dark:bg-gray-700 text-gray-700 dark:text-gray-200 rounded-full text-sm font-medium">
                   {skill}
                 </span>

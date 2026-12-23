@@ -30,3 +30,7 @@ npm-debug.log*
 # Temporary files
 .tmp/
 temp/
+
+# Kept locally only
+CLAUDE_DEV_LOG.md
+*.before-*

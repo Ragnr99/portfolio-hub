@@ -142,7 +142,7 @@ export default function Layout({ children }: LayoutProps) {
                 <span className="text-white font-bold text-xs font-display">N</span>
               </div>
               <span className="text-sm text-gray-600 dark:text-gray-400">
-                Nicholas Lubold · builds tools, games, and the occasional news reader
+                Nicholas Lubold
               </span>
             </div>
             <div className="flex items-center gap-2">

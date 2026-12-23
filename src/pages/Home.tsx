@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom'
 import { Briefcase, ArrowRight, Github, Linkedin } from 'lucide-react'
-import { PROJECTS } from '../lib/projects'
+import { PROJECTS, isExternal } from '../lib/projects'
 
 // Derived from the registry, so a project flagged `featured` shows up here
 // without this file knowing anything about it. The catalogue link is pinned on
@@ -35,17 +35,11 @@ export default function Home() {
         <div className="pointer-events-none absolute top-1/3 right-1/4 w-64 h-64 rounded-full bg-fuchsia-400/20 dark:bg-fuchsia-600/10 blur-3xl" />
 
         <div className="relative max-w-3xl mx-auto space-y-7">
-          <p className="font-display text-sm tracking-[0.3em] uppercase text-indigo-600 dark:text-indigo-400 animate-fade-up">
-            Nicholas Lubold
-          </p>
           <h1 className="font-display text-5xl md:text-7xl font-bold tracking-tight text-gray-900 dark:text-white animate-fade-up">
-            Small tools,{' '}
-            <span className="bg-gradient-to-r from-indigo-500 via-sky-500 to-cyan-400 bg-clip-text text-transparent">
-              made simple.
-            </span>
+            Nicholas Lubold
           </h1>
-          <p className="text-lg md:text-xl text-gray-600 dark:text-gray-300 max-w-2xl mx-auto animate-fade-up-slow">
-            Sites and tools that each do one thing. By day I run a Sheetz store.
+          <p className="font-display text-sm tracking-[0.3em] uppercase text-indigo-600 dark:text-indigo-400 animate-fade-up-slow">
+            Developer · Builder
           </p>
           <div className="flex flex-wrap justify-center gap-3 pt-2 animate-fade-up-slow">
             <Link
@@ -76,19 +70,17 @@ export default function Home() {
 
       {/* Featured */}
       <section className="max-w-6xl mx-auto w-full">
-        <h2 className="font-display text-3xl font-bold text-gray-900 dark:text-white mb-2 text-center">
+        <h2 className="font-display text-3xl font-bold text-gray-900 dark:text-white mb-10 text-center">
           Start here
         </h2>
-        <p className="text-gray-500 dark:text-gray-400 text-center mb-10">
-          A few to try first.
-        </p>
         <div className="grid md:grid-cols-3 gap-6">
           {FEATURED.map((f) => {
             const Icon = f.icon
+            const Card = isExternal(f.path) ? 'a' : Link
             return (
-              <Link
+              <Card
                 key={f.path}
-                to={f.path}
+                {...(isExternal(f.path) ? { href: f.path } : { to: f.path }) as { to: string }}
                 className="group bg-white dark:bg-gray-800 rounded-2xl border border-gray-200 dark:border-gray-700 overflow-hidden shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300"
               >
                 <div className={`h-1.5 bg-gradient-to-r ${f.accent}`} />
@@ -106,7 +98,7 @@ export default function Home() {
                     Explore <ArrowRight size={15} className="group-hover:translate-x-1 transition-transform" />
                   </div>
                 </div>
-              </Link>
+              </Card>
             )
           })}
         </div>
@@ -138,24 +130,6 @@ export default function Home() {
               ))}
             </div>
           </div>
-        </div>
-      </section>
-
-      {/* About */}
-      <section className="max-w-3xl mx-auto w-full">
-        <div className="h-1.5 rounded-full bg-gradient-to-r from-indigo-500 via-sky-500 to-cyan-400 mb-8" />
-        <h2 className="font-display text-3xl font-bold text-gray-900 dark:text-white mb-6">
-          About
-        </h2>
-        <div className="space-y-5 text-lg text-gray-600 dark:text-gray-300 leading-relaxed">
-          <p>
-            I run a Sheetz store, and I have a CS degree from Penn State. In my free time I
-            build small things I wanted for myself.
-          </p>
-          <p>
-            Daybreak came from wanting a calmer way to read the news, and I still use it. The
-            rest are much the same. It is all live, and the code is public if you want to look.
-          </p>
         </div>
       </section>
     </div>

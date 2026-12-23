@@ -26,17 +26,11 @@ function show(viewId) {
     if (NAV_BTN[viewId]) $(NAV_BTN[viewId]).classList.add("active");
 }
 
-// Theme: "auto" follows the clock (dark late at night); "light" / "dark" are fixed.
-let themeMode = "auto";
+// Theme: dark by default; "light" only when the reader picked it.
+let themeMode = document.body.classList.contains("dark") ? "dark" : "light";
 
 function applyTheme() {
-    let dark;
-    if (themeMode === "dark") dark = true;
-    else if (themeMode === "light") dark = false;
-    else {
-        const h = new Date().getHours();
-        dark = h < 6 || h >= 21;
-    }
+    const dark = themeMode !== "light";
     document.body.classList.toggle("dark", dark);
     const btn = document.getElementById("theme-btn");
     if (btn) {

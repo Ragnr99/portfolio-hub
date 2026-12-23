@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom'
 import { ArrowRight, Github } from 'lucide-react'
-import { PROJECTS } from '../lib/projects'
+import { PROJECTS, isExternal } from '../lib/projects'
 
 
 export default function Projects() {
@@ -63,15 +63,13 @@ export default function Projects() {
                 </div>
 
                 <div className="flex gap-3 flex-wrap">
-                  {project.demoUrl && (
-                    <Link
-                      to={project.demoUrl}
-                      className="flex items-center gap-2 px-5 py-2.5 bg-gray-900 dark:bg-white text-white dark:text-gray-900
-                                 rounded-lg hover:opacity-85 transition-opacity font-medium"
-                    >
-                      {project.demoLabel || 'View Demo'} <ArrowRight size={16} />
-                    </Link>
-                  )}
+                  {project.demoUrl && (() => {
+                    const className = 'flex items-center gap-2 px-5 py-2.5 bg-gray-900 dark:bg-white text-white dark:text-gray-900 rounded-lg hover:opacity-85 transition-opacity font-medium'
+                    const body = <>{project.demoLabel || 'View Demo'} <ArrowRight size={16} /></>
+                    return isExternal(project.demoUrl)
+                      ? <a href={project.demoUrl} className={className}>{body}</a>
+                      : <Link to={project.demoUrl} className={className}>{body}</Link>
+                  })()}
                   {project.githubUrl && (
                     <a
                       href={project.githubUrl}

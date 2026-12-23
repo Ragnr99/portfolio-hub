@@ -102,11 +102,12 @@ export default function Daybreak() {
         </a>
       </div>
 
-      <div className="rounded-2xl border border-gray-200 dark:border-gray-700 overflow-hidden shadow-sm bg-[#F4F1EA]">
+      <div className="rounded-2xl border border-gray-200 dark:border-gray-700 overflow-hidden shadow-sm bg-[#14171D]">
         <iframe
           src={APP_URL}
           title="Daybreak news reader"
           className="w-full h-[82vh] block border-0"
+          style={{ colorScheme: 'dark' }}
           loading="lazy"
         />
       </div>

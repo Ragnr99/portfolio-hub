@@ -120,7 +120,7 @@ function main() {
   const missing = []
 
   // ---- fixed routes ----
-  for (const route of routes.filter(r => r !== '/' && !r.includes(':'))) {
+  for (const route of routes.filter(r => r !== '/' && !r.includes(':') && !r.includes('*'))) {
     const m = meta.get(route)
     if (!m) { missing.push(route); continue }
     write(route.replace(/^\//, ''), inject(shell, { ...m, url: route }))

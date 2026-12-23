@@ -16,6 +16,7 @@ import { SEARCHABLE, type NavItem } from '../lib/nav'
 import { usePalworldData, ELEMENT_COLORS, palImageSlug, type Pal } from '../hooks/usePalworldData'
 import { usePokemonIndex, prettyPokemonName, type PokemonEntry } from '../hooks/usePokemonIndex'
 import { TYPE_COLORS } from '../utils/pokemonConstants'
+import { isExternal } from '../lib/projects'
 
 type Row =
   | { kind: 'page'; item: NavItem; score: number }
@@ -96,7 +97,8 @@ export default function CommandPalette({ onClose }: { onClose: () => void }) {
 
   const go = (row: Row) => {
     onClose()
-    if (row.kind === 'page') navigate(row.item.path)
+    if (row.kind === 'page' && isExternal(row.item.path)) window.location.assign(row.item.path)
+    else if (row.kind === 'page') navigate(row.item.path)
     else if (row.kind === 'pal') navigate(`/palworld/pal/${row.pal.slug}`)
     else navigate(`/pokedex/${row.mon.name}`)
   }

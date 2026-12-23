@@ -35,7 +35,7 @@ export interface Project {
   icon: LucideIcon
   accent: string          // tailwind gradient for the banner
   iconTint: string
-  demoUrl?: string        // in-app route
+  demoUrl?: string        // in-app route, or a full https:// address
   demoLabel?: string
   githubUrl?: string
   status: 'Beta' | 'In Development'
@@ -46,6 +46,9 @@ export interface Project {
   /** Extra search terms. */
   keywords?: string[]
 }
+
+/** True for a demo that lives on another site and needs a plain link. */
+export const isExternal = (url: string) => url.startsWith('https://')
 
 export const PROJECTS: Project[] = [
   {
@@ -156,33 +159,18 @@ export const PROJECTS: Project[] = [
     status: 'Beta',
   },
   {
-    id: 'deckbook',
-    keywords: ['mtg','magic','commander','edh','deck','cards','collection','mana vault','yshtola','ghalta','giada'],
+    id: 'mana-vault',
+    keywords: ['mtg','magic','commander','edh','deck','cards','collection','mana vault','battler','play','game','rules engine','bot','yshtola','ghalta','giada'],
     title: 'Mana Vault',
-    description: 'My Magic: The Gathering decks and card collection',
+    description: 'Magic: The Gathering decks, card collection and battler',
     longDescription:
-      'My Magic: The Gathering decks and the cards I own, in one site. Card data and live prices come from Scryfall.',
-    tags: ['Python', 'JavaScript', 'Scryfall API', 'Data Pipeline'],
+      'My Magic: The Gathering Commander decks and the cards I own, with a battler to play the decks against a bot or a friend on a rules engine. Card data and prices come from Scryfall.',
+    tags: ['TypeScript', 'Game Engine', 'Scryfall API'],
     icon: Layers,
     accent: 'from-violet-500 via-purple-400 to-amber-400',
     iconTint: 'bg-violet-100 dark:bg-violet-900/40 text-violet-600 dark:text-violet-300',
-    demoUrl: '/deckbook',
+    demoUrl: 'https://vault.nicholaslubold.com/',
     demoLabel: 'Open Mana Vault',
-    status: 'Beta',
-  },
-  {
-    id: 'battler',
-    keywords: ['mtg','magic','commander','edh','game','rules engine','bot','battler','play','yshtola','ghalta','giada'],
-    title: 'MTG Battler',
-    description: 'Play my Commander decks against each other or a bot, on a full rules engine',
-    longDescription:
-      'A Magic: The Gathering Commander battler that plays my three Commander decks, read live from Mana Vault. A pure TypeScript rules engine follows the Comprehensive Rules (the stack and priority, combat, the layer system, replacement effects, commander damage), every card in the decks is scripted and tested, and every game is a replayable action log with undo. Hidden information is filtered by the engine, so a hand never reaches the other seat. Play hotseat with a friend or against a rules-of-thumb bot that only sees what a player would.',
-    tags: ['TypeScript', 'Game Engine', 'Vite', 'Scryfall API'],
-    icon: Swords,
-    accent: 'from-amber-500 via-orange-400 to-violet-500',
-    iconTint: 'bg-amber-100 dark:bg-amber-900/40 text-amber-600 dark:text-amber-300',
-    demoUrl: '/battler',
-    demoLabel: 'Open the Battler',
     status: 'Beta',
   },
   {

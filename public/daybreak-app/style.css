@@ -14,6 +14,7 @@
 }
 
 body.dark {
+    color-scheme: dark;
     --paper: #14171D;
     --ink: #ECE7DC;
     --ink-soft: #9AA1AE;
@@ -45,6 +46,7 @@ html, body {
     text-rendering: optimizeLegibility;
 }
 body { overflow: hidden; display: flex; flex-direction: column; }
+html:has(body.dark) { background: #14171D; color-scheme: dark; }  /* no light edge around the dark page */
 
 /* the static top bar stays; views swap in the space below it */
 .views { position: relative; flex: 1; min-height: 0; }
@@ -778,6 +780,7 @@ body.dark { --map-gain: #12704A; --map-loss: #8E2F27; --map-flat: #2A313C; }
     backdrop-filter: blur(3px);
 }
 .welcome-overlay[hidden] { display: none; }
+body.dark .welcome-overlay { background: rgba(0, 0, 0, 0.6); }  /* --ink is pale here, which washed the page out */
 .welcome-card {
     background: var(--paper);
     border: 1px solid var(--hairline);

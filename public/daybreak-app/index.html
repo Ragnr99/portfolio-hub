@@ -4,12 +4,18 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Daybreak</title>
+    <meta name="color-scheme" content="dark">
+    <style>html { background: #14171D; }</style>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="dark">
+    <script>
+        /* Dark unless this reader chose light before (the web copy remembers it here). */
+        try { if (JSON.parse(localStorage.getItem("daybreak.setting.theme")) === "light") document.body.classList.remove("dark"); } catch (e) {}
+    </script>
     <!-- STATIC TOP BAR: persists across every view -->
     <header class="top-bar">
         <div class="top-left">
@@ -27,7 +33,7 @@
             <button id="diet-btn" class="ghost-btn">Balance</button>
             <button id="markets-btn" class="ghost-btn">Markets</button>
             <button id="refresh-btn" class="ghost-btn">Refresh</button>
-            <button id="theme-btn" class="ghost-btn" title="Switch to dark mode">&#9728;</button>
+            <button id="theme-btn" class="ghost-btn" title="Switch to light mode">&#9790;</button>
         </div>
     </header>
 

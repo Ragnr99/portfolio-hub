@@ -22,8 +22,8 @@ window.addEventListener("pywebviewready", async () => {
     } catch (e) { /* no welcome is better than a broken one */ }
     try {
         const t = await window.pywebview.api.get_setting("theme");
-        if (["auto", "light", "dark"].includes(t.value)) { themeMode = t.value; applyTheme(); }
-    } catch (e) { /* keep auto */ }
+        if (["light", "dark"].includes(t.value)) { themeMode = t.value; applyTheme(); }
+    } catch (e) { /* keep dark */ }
     await initSaved();
     loadArticles(false);
 });
@@ -37,7 +37,6 @@ window.addEventListener("DOMContentLoaded", () => {
     const tick = () => {
         const now = new Date();
         $("top-clock").textContent = now.toLocaleTimeString([], { hour: "numeric", minute: "2-digit", second: "2-digit" });
-        if (now.getSeconds() === 0) applyTheme();  // theme check once a minute
     };
     tick();
     setInterval(tick, 1000);

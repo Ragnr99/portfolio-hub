@@ -12,7 +12,7 @@
  */
 
 import {
-  Newspaper, Gamepad2, Swords, BookOpen, Map, Code, Egg, Network, Sparkles, Package,
+  Newspaper, Swords, BookOpen, Map, Code, Egg, Network, Sparkles, Package,
   ScrollText, Layers,
   type LucideIcon,
 } from 'lucide-react'
@@ -179,28 +179,12 @@ export const PROJECTS: Project[] = [
     title: 'This Website',
     description: 'The site you are on right now',
     longDescription:
-      'Single-page portfolio built with React, TypeScript, Vite, and TailwindCSS. Dark mode, the arcade, a full Pokédex, the damage calculator, and a screenshot showcase of the Daybreak reader. Deployed to GitHub Pages on a custom domain with a one-command build-and-ship script.',
+      'Single-page portfolio built with React, TypeScript, Vite, and TailwindCSS. Dark mode, a full Pokédex, the damage calculator, and a screenshot showcase of the Daybreak reader. Deployed to GitHub Pages on a custom domain with a one-command build-and-ship script.',
     tags: ['React', 'TypeScript', 'Vite', 'TailwindCSS', 'GitHub Pages'],
     icon: Code,
     accent: 'from-blue-500 via-sky-400 to-indigo-500',
     iconTint: 'bg-blue-100 dark:bg-blue-900/40 text-blue-600 dark:text-blue-300',
     githubUrl: 'https://github.com/Ragnr99/portfolio-hub',
     status: 'In Development',
-  },  {
-    id: 'arcade',
-    keywords: ['game','snake','tetris','pacman','breakout','asteroids','flappy'],
-    featured: true,
-    title: 'The Arcade',
-    description: 'Seven games: six arcade classics and a deck-building roguelike',
-    longDescription:
-      'Seven games on one cabinet. Six are arcade classics in TypeScript on raw HTML5 canvas, with real game-loop architecture, collision, and local high scores: Tetris, Breakout, Flappy, Asteroids, Snake and Pac-Man. The seventh is Deckfall, a deck-building roguelike, and the opposite kind of game: a branching five-tier map, 16 cards with upgrades, relics, status effects, and enemies whose next move is always telegraphed on a fixed cycle, so every fight is solvable on sight. Its rules are a pure engine with no rendering in it, which meant the balance could be tested headlessly: 9,000 simulated runs, zero crashes or soft-locks, tuned until random play wins ~15% and competent play wins ~50%.',
-    tags: ['TypeScript', 'HTML5 Canvas', 'Game Loops', 'Roguelike', 'Simulation-tested'],
-    icon: Gamepad2,
-    accent: 'from-fuchsia-500 via-purple-500 to-cyan-400',
-    iconTint: 'bg-fuchsia-100 dark:bg-fuchsia-900/40 text-fuchsia-600 dark:text-fuchsia-300',
-    demoUrl: '/games',
-    demoLabel: 'Enter the Arcade',
-    githubUrl: 'https://github.com/Ragnr99/portfolio-hub',
-    status: 'Beta',
   },
 ]

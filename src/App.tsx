@@ -8,7 +8,6 @@ import Home from './pages/Home'
 import Daybreak from './pages/Daybreak'
 import Clustering from './pages/Clustering'
 import Projects from './pages/Projects'
-import Games from './pages/Games'
 import Pokedex from './pages/Pokedex'
 import DamageCalc from './pages/DamageCalc'
 import Palworld from './pages/Palworld'
@@ -45,7 +44,6 @@ function App() {
             <Route path="/daybreak" element={<Daybreak />} />
             <Route path="/daybreak/clustering" element={<Clustering />} />
             <Route path="/projects" element={<Projects />} />
-            <Route path="/games" element={<Games />} />
             <Route path="/pokedex" element={<Pokedex />} />
             <Route path="/pokedex/:slug" element={<PokemonPage />} />
             <Route path="/calc" element={<DamageCalc />} />

@@ -76,6 +76,21 @@ export const PROJECTS: Project[] = [
     status: 'Beta',
   },
   {
+    id: 'mana-vault',
+    keywords: ['mtg','magic','commander','edh','deck','cards','collection','mana vault','battler','play','game','rules engine','bot','yshtola','ghalta','giada'],
+    title: 'Mana Vault',
+    description: 'Magic: The Gathering decks, card collection and battler',
+    longDescription:
+      'My Magic: The Gathering Commander decks and the cards I own, with a battler to play the decks against a bot or a friend on a rules engine. Card data and prices come from Scryfall.',
+    tags: ['TypeScript', 'Game Engine', 'Scryfall API'],
+    icon: Layers,
+    accent: 'from-violet-500 via-purple-400 to-amber-400',
+    iconTint: 'bg-violet-100 dark:bg-violet-900/40 text-violet-600 dark:text-violet-300',
+    demoUrl: 'https://vault.nicholaslubold.com/',
+    demoLabel: 'Open Mana Vault',
+    status: 'Beta',
+  },
+  {
     id: 'damage-calc',
     keywords: ['pokemon','damage','battle','smogon','calculator'],
     title: 'Damage Calculator',
@@ -156,21 +171,6 @@ export const PROJECTS: Project[] = [
     demoUrl: '/palworld',
     demoLabel: 'Open the tools',
     githubUrl: 'https://github.com/Ragnr99/palworld-map',
-    status: 'Beta',
-  },
-  {
-    id: 'mana-vault',
-    keywords: ['mtg','magic','commander','edh','deck','cards','collection','mana vault','battler','play','game','rules engine','bot','yshtola','ghalta','giada'],
-    title: 'Mana Vault',
-    description: 'Magic: The Gathering decks, card collection and battler',
-    longDescription:
-      'My Magic: The Gathering Commander decks and the cards I own, with a battler to play the decks against a bot or a friend on a rules engine. Card data and prices come from Scryfall.',
-    tags: ['TypeScript', 'Game Engine', 'Scryfall API'],
-    icon: Layers,
-    accent: 'from-violet-500 via-purple-400 to-amber-400',
-    iconTint: 'bg-violet-100 dark:bg-violet-900/40 text-violet-600 dark:text-violet-300',
-    demoUrl: 'https://vault.nicholaslubold.com/',
-    demoLabel: 'Open Mana Vault',
     status: 'Beta',
   },
   {
